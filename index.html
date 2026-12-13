@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Všeobecná chémia – príprava na skúšku</title>
+<meta name="claude:search" content="Stránka na prípravu na skúšku zo všeobecnej chémie v slovenčine. Obsahuje test s krúžkovačkami a doplňovačkami podľa tém prednášok, obsahy jednotlivých prednášok na zapamätanie, prehľad zákonov a konštánt s vysvetlením a stručný výťah z každej prednášky. Funguje ako kartičky na samoskúšanie s počítaním skóre a opakovaním chybných otázok.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111315);--ink:light-dark(#121212,#eceae2);--mut:light-dark(#555a60,#a3a7ab);--y:light-dark(#ffe14d,#2c2910);--yi:light-dark(#121212,#ffe27a);--acc:light-dark(#1f4fd8,#86a8ff);--card:light-dark(#f4f5f7,#1b1e21);--line:light-dark(#d9dce0,#30343a);--ok:light-dark(#0f7a3d,#5fd68f);--bad:light-dark(#c2261b,#ff7d72);--okb:light-dark(#e3f6ea,#14301f);--badb:light-dark(#fde6e3,#3a1714)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+h3{font-size:19px;margin-bottom:6px}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin-inline:auto}
+.lead{color:var(--mut);max-width:70ch;margin:0 0 20px}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+button{min-height:44px;padding:8px 16px;border-radius:10px;border:2px solid var(--ink);background:var(--bg);cursor:pointer;font-weight:600}
+button.pri{background:var(--ink);color:var(--bg)}
+button:focus-visible,select:focus-visible,input:focus-visible,.law:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+select,input[type=text]{min-height:44px;padding:8px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg)}
+sub,sup{line-height:0}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:7.5em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--mut);font-size:14px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header{background:var(--y);color:var(--yi)}
+header h1{font-size:clamp(32px,5.2vw,52px);font-weight:800;max-width:16ch}
+header p{margin:12px 0 0;max-width:62ch;font-size:18px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:18px;font-size:16px}
+.facts b{font-family:Archivo,sans-serif;font-size:22px;display:block;line-height:1.1}
+nav.scroll{display:flex;gap:8px;margin-top:22px;padding-bottom:4px}
+nav a{flex:none;color:inherit;font-weight:700;text-decoration:none;border:2px solid currentColor;border-radius:999px;padding:8px 16px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:var(--yi);color:var(--y)}
+</style>
+<header class="band"><div class="in">
+<h1>Všeobecná chémia: príprava na skúšku</h1>
+<p>Všetko je z prezentácií doc. Feszterovej (prednášky 0 – 13). Najprv si urob test, potom sa nauč obsahy prednášok (jeden obsah býva otázkou na skúške) a zopakuj si zákony, konštanty a výťah.</p>
+<div class="facts">
+<div><b>utorok 15. 12.</b>skúška</div>
+<div><b>80 + 20 b</b>skúška + semináre</div>
+<div><b>60 %</b>treba na úspech</div>
+<div><b>písomná + ústna</b>forma skúšky</div>
+</div>
+<nav class="scroll" aria-label="Sekcie"><a href="#test">Test</a><a href="#obsahy">Obsahy prednášok</a><a href="#zakony">Zákony</a><a href="#konstanty">Konštanty</a><a href="#vytah">Výťah z prednášok</a><a href="#pozor">Chyby v podkladoch</a></nav>
+</div></header>
+
+<style>
+#test{background:var(--bg)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:18px}
+.ctl label{display:grid;gap:4px;font-size:14px;color:var(--mut);font-weight:600}
+.chk{display:flex!important;align-items:center;gap:8px;min-height:44px;color:var(--ink)!important;font-size:16px!important}
+.chk input{width:22px;height:22px;accent-color:var(--acc)}
+.qwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:20px}
+@media(max-width:820px){.qwrap{grid-template-columns:minmax(0,1fr)}}
+.qc{background:var(--card);border-radius:18px;padding:clamp(18px,3vw,32px);min-height:340px}
+.qmeta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--mut);font-size:15px;font-weight:600}
+.qtype{color:var(--acc)}
+.qq{font-family:Archivo,sans-serif;font-weight:600;font-size:clamp(21px,2.6vw,27px);line-height:1.25;margin:14px 0 20px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;border:2px solid var(--line);background:var(--bg);font-weight:600;display:flex;gap:12px;align-items:flex-start;padding:12px 14px}
+.opt:hover:not(:disabled){border-color:var(--ink)}
+.opt i{font-style:normal;flex:none;width:26px;height:26px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center;font-size:14px;color:var(--mut)}
+.opt.ok{border-color:var(--ok);background:var(--okb)}
+.opt.bad{border-color:var(--bad);background:var(--badb)}
+.opt:disabled{cursor:default;color:inherit}
+.fill{display:flex;gap:10px;flex-wrap:wrap}
+.fill input{flex:1 1 220px}
+.fb{margin-top:18px;padding:14px 16px;border-radius:12px;display:none}
+.fb.ok{display:block;background:var(--okb)}
+.fb.bad{display:block;background:var(--badb)}
+.fb b{display:block;font-size:18px}
+.fb .ok b{color:var(--ok)}
+.nx{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+.side{display:grid;gap:14px;align-content:start}
+.score{background:var(--y);color:var(--yi);border-radius:18px;padding:20px}
+.score .big{font-family:Archivo,sans-serif;font-weight:800;font-size:52px;line-height:1}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin-top:12px;display:flex}
+.bar span{display:block;height:100%}
+.tips{font-size:15px;color:var(--mut);margin:0}
+.wl{margin:12px 0 0;padding-left:20px}
+.wl li{margin-bottom:8px}
+</style>
+<section class="band" id="test"><div class="in">
+<h2>Test: krúžkovačky a doplňovačky</h2>
+<p class="lead">Vyber tému a typ otázok. Pri krúžkovačke klikni na odpoveď (alebo stlač 1 – 4), pri doplňovačke napíš slovo či číslo a stlač Enter. Na diakritike ani veľkých písmenách nezáleží. Otázky, ktoré pokazíš, si stránka zapamätá, takže si ich potom môžeš zopakovať samostatne.</p>
+<div class="ctl">
+<label>Téma<select id="fT"></select></label>
+<label>Typ<select id="fY"><option value="">krúžkovačky aj doplňovačky</option><option value="m">len krúžkovačky</option><option value="f">len doplňovačky</option></select></label>
+<label>Počet<select id="fN"><option>10</option><option selected>20</option><option>40</option><option value="999">všetky</option></select></label>
+<label class="chk"><input type="checkbox" id="fW"> len tie, čo som pokazil (<span id="wc">0</span>)</label>
+<button class="pri" id="go">Nový test</button>
+</div>
+<div class="qwrap">
+<div class="qc" id="qc" aria-live="polite"></div>
+<div class="side">
+<div class="score"><div>Správne</div><div class="big" id="sc">0 / 0</div><div class="bar"><span id="bo" style="background:var(--ok)"></span><span id="bb" style="background:var(--bad)"></span></div><div id="sp" style="margin-top:8px;font-weight:600"></div></div>
+<p class="tips">Pri doplňovačke, kde máš odpoveď vecne správne, ale inak napísanú, klikni na „Mal som pravdu“, aby sa ti zarátala.</p>
+<button id="clr">Vymazať zoznam chýb</button>
+</div>
+</div>
+</div></section>
+
+<style>
+#obsahy{background:var(--y);color:var(--yi)}
+#obsahy .lead{color:inherit;opacity:.85}
+.obs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.ob{background:var(--bg);color:var(--ink);border-radius:14px;padding:18px}
+.ob h3{font-size:22px}
+.ob .th{color:var(--acc);font-weight:700;font-size:15px;margin-bottom:8px}
+.ob ol{margin:0;padding-left:22px}
+.ob li{margin-bottom:4px}
+.ob .nt{font-size:14px;color:var(--mut);margin-top:8px}
+.ob.wide{grid-column:1/-1}
+.ob.wide ol{columns:2 300px;column-gap:32px}
+.ob.wide li{break-inside:avoid}
+.hideo .ob li{cursor:pointer}
+.hideo .ob li:not(.open),.hideo .ob:not(.all) .th{filter:blur(6px);user-select:none}
+.hideo .ob .th{cursor:pointer}
+.ob .rv{display:none;margin-top:10px;min-height:40px;padding:6px 12px;font-size:15px}
+.hideo .ob .rv{display:inline-block}
+</style>
+<section class="band" id="obsahy"><div class="in">
+<div class="top"><div><h2>Obsahy prednášok</h2><p class="lead" style="margin:0">Obsah zo začiatku každej prezentácie, doslovne. Na skúške sa pýta ako samostatná otázka, napr. „Napíšte obsah 5. prednášky“. Zapni skúšanie: body sa rozmažú. Skús si ich povedať naspamäť a potom ich odkrývaj kliknutím po jednom. Otázky k obsahom sú aj v teste (téma „Obsahy prednášok“).</p></div>
+<label class="chk" style="color:inherit!important"><input type="checkbox" id="ho"> skúšaj ma (skryť body)</label></div>
+<div class="obs" id="obs"></div>
+</div></section>
+
+<style>
+#zakony{background:var(--card)}
+.top{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.laws{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.law{background:var(--bg);border-radius:14px;padding:18px;border:2px solid transparent}
+.law .who{color:var(--acc);font-weight:700;font-size:15px;margin-bottom:8px}
+.law p{margin:0}
+.law .f{margin-top:10px;font-family:Archivo,sans-serif;font-weight:600;font-size:18px;background:var(--y);color:var(--yi);display:inline-block;padding:2px 10px;border-radius:6px}
+.law .d{font-size:14px;color:var(--mut);margin-top:8px}
+.hide .law{cursor:pointer}
+.hide .law:not(.open) .body{filter:blur(7px);user-select:none}
+.hide .law:not(.open){border-color:var(--line)}
+</style>
+<section class="band" id="zakony"><div class="in">
+<div class="top"><div><h2>Zákony, princípy a pravidlá</h2><p class="lead" style="margin:0">Na skúške treba vedieť znenie aj autora. Zapni skúšanie: znenia sa rozmažú a odkryješ ich kliknutím.</p></div>
+<label class="chk"><input type="checkbox" id="hl"> skúšaj ma (skryť znenia)</label></div>
+<div class="laws" id="laws"></div>
+</div></section>
+
+<style>
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mut)}
+td:first-child{font-weight:700}
+.val{font-family:Archivo,sans-serif;font-weight:600}
+.hidev .val{filter:blur(6px);cursor:pointer}
+.hidev .val.open{filter:none}
+.add{font-size:13px;color:var(--acc);font-weight:700;margin-left:4px}
+</style>
+<section class="band" id="konstanty"><div class="in">
+<div class="top"><div><h2>Konštanty</h2><p class="lead" style="margin:0">Hodnoty, ktoré treba vedieť naspamäť, a konštanty, ktoré budeš vysvetľovať. Značka <span class="add">doplnené</span> označuje údaj, ktorý v prezentácii nie je, ale patrí k téme.</p></div>
+<label class="chk"><input type="checkbox" id="hv"> skryť hodnoty</label></div>
+<h3>Číselné hodnoty</h3>
+<table class="stack" id="tc1"><thead><tr><th>Konštanta</th><th>Značka</th><th>Hodnota</th><th>Čo vyjadruje</th></tr></thead><tbody></tbody></table>
+<h3 style="margin-top:32px">Konštanty, ktoré treba vedieť vysvetliť</h3>
+<table class="stack" id="tc2"><thead><tr><th>Konštanta</th><th>Vzťah</th><th>Čo znamená a od čoho závisí</th></tr></thead><tbody></tbody></table>
+</div></section>
+
+<style>
+#vytah{background:var(--bg)}
+.lec{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:18px}
+.lc{border-top:4px solid var(--ink);padding-top:14px}
+.lc h3 span{color:var(--acc);margin-right:6px}
+.lc ul{margin:8px 0 0;padding-left:20px}
+.lc li{margin-bottom:5px}
+</style>
+<section class="band" id="vytah"><div class="in">
+<h2>Výťah z prednášok</h2>
+<p class="lead">To podstatné z každej prednášky: definície, pojmy, vzťahy a mená, ktoré sa pýtajú.</p>
+<div class="lec" id="lec"></div>
+</div></section>
+
+<style>
+#pozor{background:var(--y);color:var(--yi)}
+#pozor ul{margin:0;padding-left:20px;max-width:80ch}
+#pozor li{margin-bottom:8px}
+footer{padding:20px max(5vw,16px);font-size:14px;color:var(--mut)}
+</style>
+<section class="band" id="pozor"><div class="in">
+<h2>Pozor na chyby v podkladoch</h2>
+<p style="margin:0 0 14px;max-width:70ch">V prezentáciách je zopár preklepov. Na skúške píš správnu verziu:</p>
+<ul>
+<li><b>Planckova konštanta</b> je na slide ako „60626·10<sup>-34</sup>“. Správne je <b>h = 6,626·10<sup>-34</sup> J·s</b>.</li>
+<li><b>Izobary</b> sú v 1. prednáške zapísané ako Z<sub>1</sub> = Z<sub>2</sub> a A<sub>1</sub> = A<sub>2</sub>, čo by boli izotopy. Správne: <b>Z<sub>1</sub> ≠ Z<sub>2</sub>, A<sub>1</sub> = A<sub>2</sub></b> (napr. <sup>78</sup>Se a <sup>78</sup>Kr). Izotopy: Z<sub>1</sub> = Z<sub>2</sub>, A<sub>1</sub> ≠ A<sub>2</sub>.</li>
+<li>V 8. prednáške sa číslo, ktoré udáva, koľkokrát sa zrýchli reakcia pri zvýšení teploty o 10 °C, nazýva „rýchlostná konštanta k“. Presnejší názov je <b>teplotný koeficient</b> (van’t Hoffovo pravidlo, 2 – 4×). Rýchlostná konštanta k je koeficient úmernosti v rovnici v = k[X][Y].</li>
+<li><b>Adiabatický dej</b> je v 7. prednáške zapísaný „Q = konšt.“. Myslí sa tým, že sústava <b>nevymieňa teplo</b> s okolím (Q = 0).</li>
+<li>Tabuľka redoxných potenciálov v 12. prednáške je posunutá. Ber hodnoty z textu: MnO<sub>4</sub><sup>-</sup>/Mn<sup>2+</sup> 1,51 V; Ce<sup>4+</sup>/Ce<sup>3+</sup> 1,61 V; BrO<sub>3</sub><sup>-</sup>/Br<sup>-</sup> 1,42 V; Cr<sub>2</sub>O<sub>7</sub><sup>2-</sup>/Cr<sup>3+</sup> 1,33 V; I<sub>2</sub>/I<sup>-</sup> 0,54 V.</li>
+<li>Pri zákonoch plynov sa prednáška drží slovenskej školskej konvencie: <b>izobarický dej = Gay-Lussacov zákon</b>, <b>izochorický dej = Charlesov zákon</b>. V zahraničných učebniciach býva poradie naopak, ale na skúšku píš podľa prednášky.</li>
+</ul>
+</div></section>
+<footer><div class="in">Zdroj: prednášky 0 – 13 z predmetu Všeobecná chémia (KCH/VCH/22), UKF Nitra. Položky označené „doplnené“ v prezentáciách nie sú. Patria k témam zo sylabu (entrópia, Gibbsova energia, poriadok reakcie, hodnoty F a K<sub>v</sub>).</div></footer>
+
+<script>
+{
+const T={o:'Obsahy prednášok',1:'Základné pojmy a zákony',2:'Stavba atómu, modely atómu',3:'Spektrum H, kvantové čísla',4:'Chemická väzba',5:'Hybridizácia, iónová a kovová väzba',6:'Skupenské stavy',7:'Termodynamika',8:'Kinetika a katalýza',9:'Rovnováha a elektrochémia',10:'Kyseliny, zásady, pH',12:'Redoxné reakcie a titrácie',13:'Komplexy a komplexometria'};
+// krúžkovačky: o[0] je správna odpoveď (pri zobrazení sa miešajú)
+const M=[
+[1,'Zákon stálych zlučovacích pomerov sformuloval','J. L. Proust|J. Dalton|J. L. Gay-Lussac|A. Avogadro','Hmotnostný pomer prvkov v zlúčenine je vždy rovnaký a nezávisí od spôsobu prípravy.'],
+[1,'Zákon násobných zlučovacích pomerov sformuloval','J. Dalton|J. L. Proust|A. L. Lavoisier|J. L. Gay-Lussac','Ak dva prvky tvoria viac zlúčenín, hmotnosti jedného prvku viazané na rovnaké množstvo druhého sú v pomere malých celých čísel.'],
+[1,'„Plyny sa zlučujú v objemových pomeroch malých celých čísel (pri stálej T a p).“ Ide o zákon','stálych objemových pomerov (Gay-Lussac)|Avogadrov zákon|Boyleov-Mariottov zákon|zákon násobných zlučovacích pomerov (Dalton)',''],
+[1,'Atómová hmotnostná jednotka u je','1/12 hmotnosti nuklidu <sup>12</sup>C|hmotnosť jedného protónu|1/16 hmotnosti atómu kyslíka|hmotnosť atómu vodíka <sup>1</sup>H','Zavedená v roku 1961: 1 u = 1,66·10<sup>-27</sup> kg.'],
+[1,'Nuklidy s rovnakým protónovým číslom Z a rôznym nukleónovým číslom A sú','izotopy|izobary|izotony|izoméry',''],
+[1,'<sup>78</sup><sub>34</sub>Se a <sup>78</sup><sub>36</sub>Kr sú príkladom','izobarov|izotopov|izotonov|alotropických modifikácií','Rovnaké A, rôzne Z.'],
+[1,'<sup>136</sup><sub>54</sub>Xe a <sup>138</sup><sub>56</sub>Ba (po 82 neutrónov) sú','izotony|izobary|izotopy|nuklidy toho istého prvku','Izotony majú rovnaký počet neutrónov: A − Z = 82.'],
+[1,'Ktorý dej je chemický?','fotosyntéza|odparovanie vody|kondenzácia vodných pár|topenie ľadu','Pri chemickom deji vznikajú nové látky (z CO<sub>2</sub> a H<sub>2</sub>O vznikajú sacharidy).'],
+[1,'O ktorom deji nevieme jednoznačne povedať, či je fyzikálny alebo chemický?','adsorpcia plynov na povrchu tuhých látok|fotosyntéza|var vody|horenie uhlíka',''],
+[1,'Koloidný roztok a suspenzia sú','heterogénne zmesi|homogénne zmesi|chemické indivíduá|zlúčeniny',''],
+[1,'Relatívna atómová hmotnosť A<sub>r</sub> je','bezrozmerné číslo|veličina v kg|veličina v g·mol<sup>-1</sup>|veličina v mol',''],
+[1,'Koľko chemických prvkov je mononuklidových?','20|56|8|92','V prírode je 329 nuklidov: 273 stabilných a 56 rádioaktívnych.'],
+[2,'Elektrón objavil v roku 1897','J. J. Thomson|E. Rutherford|N. Bohr|J. Chadwick','Pri štúdiu katódového žiarenia. Nobelova cena za fyziku 1906.'],
+[2,'Planetárny model atómu vypracoval (1911 – 1912)','E. Rutherford|J. J. Thomson|N. Bohr|A. Sommerfeld',''],
+[2,'Ktorý model sa nazýva aj stacionárny (kladný náboj je rovnomerne rozložený po celom atóme)?','Thomsonov (1904)|Rutherfordov|Bohrov|kvantovo-mechanický',''],
+[2,'Prečo Rutherfordov model nevyhovoval?','obiehajúci elektrón by vyžaroval energiu spojito, no atómové spektrá sú čiarové|nepočítal s existenciou jadra|nepoznal elektróny|predpokladal nepohyblivé častice',''],
+[2,'Termíny alfa, beta a gama lúče zaviedol','E. Rutherford|H. Becquerel|M. Curie-Skłodowská|J. J. Thomson',''],
+[2,'Rutherford dostal Nobelovu cenu v roku 1908 za','chémiu – rozpad prvkov a chémia rádioaktívnych látok|fyziku – objav jadra|fyziku – objav elektrónu|chémiu – objav neutrónu','Dokázal, že rádioaktivita je spontánny rozpad atómu. Ako prvý premenil dusík na kyslík.'],
+[2,'Neutrón objavil v roku 1932','J. Chadwick|E. Rutherford|N. Bohr|W. Heisenberg',''],
+[2,'Eliptické dráhy elektrónov doplnil do Bohrovho modelu (1915)','A. Sommerfeld|M. Planck|W. Pauli|E. Schrödinger',''],
+[2,'Kvantovanie energie potvrdil A. Einstein (1905) v súvislosti s','fotoelektrickým javom|Zeemanovým javom|difrakciou elektrónov|rádioaktívnym rozpadom',''],
+[2,'Hmotnosť elektrónu je približne','9,11·10<sup>-31</sup> kg|1,67·10<sup>-27</sup> kg|1,6·10<sup>-19</sup> kg|6,626·10<sup>-34</sup> kg',''],
+[2,'Rozmery atómov sú rádovo','10<sup>-10</sup> m|10<sup>-15</sup> m|10<sup>-6</sup> m|10<sup>-3</sup> m','Jadro je 10 000 až 100 000-krát menšie a sústreďuje 99 % hmotnosti atómu.'],
+[2,'Podľa Bohrovho postulátu elektrón pri pohybe po stacionárnej dráhe','energiu nevyžaruje ani nepohlcuje|vyžaruje energiu spojito|neustále pohlcuje fotóny|sa po špirále blíži k jadru','Energiu vyžiari alebo pohltí len pri prechode medzi dráhami: ΔE = h·ν.'],
+[3,'Balmerova séria vzniká prechodmi elektrónu na hladinu','n = 2|n = 1|n = 3|n = 4','Lyman n = 1 (UV), Balmer n = 2 (4 čiary vo VIS), Paschen n = 3 (IR), Brackett n = 4, Pfund n = 5.'],
+[3,'Spojité spektrum pozorujeme, ak je zdrojom svetla','rozžeravená tuhá látka (vlákno žiarovky)|ortuťová výbojka|vodíková výbojka|plameň so sodíkom',''],
+[3,'Bohrov model nevedel vysvetliť','Zeemanov jav (štiepenie čiar v magnetickom poli)|čiarové spektrum vodíka|Balmerovu sériu|kvantovanie energie','Zlyhával aj pri spektrách viacelektrónových atómov.'],
+[3,'Princíp neurčitosti (nemožno presne určiť polohu aj rýchlosť) vyslovil','W. Heisenberg|E. Schrödinger|L. de Broglie|W. Pauli',''],
+[3,'Predpoklad, že všetky hmotné telesá majú aj vlnové vlastnosti (1923), vyslovil','L. de Broglie|M. Planck|N. Bohr|M. Born','Potvrdila ho difrakcia elektrónov na kryštáloch.'],
+[3,'Vedľajšie kvantové číslo l určuje','tvar orbitálu|veľkosť a energiu orbitálu|orientáciu orbitálu v priestore|spin elektrónu','n určuje veľkosť a energiu, l tvar, m orientáciu.'],
+[3,'Koľko hodnôt môže mať magnetické kvantové číslo m pre l = 2?','5|3|7|2','2l + 1 = 5, teda päť orbitálov d.'],
+[3,'Pre n = 3 môže vedľajšie kvantové číslo l nadobúdať hodnoty','0, 1, 2|1, 2, 3|0, 1, 2, 3|−2 až +2',''],
+[3,'„V atóme nemôžu byť dva elektróny so všetkými štyrmi kvantovými číslami rovnakými.“ To je','Pauliho vylučovací princíp|Hundovo pravidlo|výstavbový princíp|princíp neurčitosti',''],
+[3,'Hundovo pravidlo (maximálnej multiplicity) hovorí, že','orbitály s rovnakou energiou sa zapĺňajú tak, aby bol maximálny počet nespárených elektrónov|elektróny obsadzujú najprv orbitály s najnižšou energiou|v orbitáli sú najviac 2 elektróny|energia rastie s n a l',''],
+[3,'Ktorý orbitál sa obsadzuje skôr?','4s|3d|4p|4d','Poradie: 1s < 2s < 2p < 3s < 3p < 4s ≈ 3d < 4p < 5s ≈ 4d …'],
+[3,'Fyzikálny význam |ψ|<sup>2</sup> je','pravdepodobnosť výskytu elektrónu v danom bode priestoru|energia elektrónu|polomer dráhy elektrónu|rýchlosť elektrónu',''],
+[3,'Orbitál p má tvar','činky (priestorovej osmičky)|gule|štvorlístka|kruhu',''],
+[4,'Najvyššiu elektronegativitu (podľa Paulinga) má','fluór (4,0)|kyslík|chlór|cézium','Najnižšiu majú cézium a francium (0,7).'],
+[4,'Väzba s rozdielom elektronegativít Δx = 1,2 je','polárna kovalentná|nepolárna kovalentná|iónová|kovová','Nepolárna < 0,4; polárna 0,4 – 1,7; iónová > 1,7.'],
+[4,'Kosselova teória (1915) vysvetľuje väzbu ako','odovzdanie elektrónov medzi atómami (iónová väzba)|spoločné elektrónové páry (kovalentná väzba)|delokalizované elektróny (kovová väzba)|prekrytie hybridných orbitálov','Lewis (1916) zaviedol spoločné elektrónové páry. Spojením oboch teórií vznikla prvá elektrónová teória väzby.'],
+[4,'Väzba σ','je rotačne symetrická okolo spojnice jadier|vzniká prekrytím orbitálov kolmo na spojnicu jadier|nemá rotačnú symetriu|vzniká len medzi orbitálmi d',''],
+[4,'Dipólový moment je definovaný ako','µ = Q · l|µ = Q / l|µ = l / Q|µ = Q<sup>2</sup> · l','Je to vektor, ktorý smeruje od záporného pólu ku kladnému. 1 D = 3,33·10<sup>-30</sup> C·m.'],
+[4,'Ktorá molekula má najväčší dipólový moment?','HF|HCl|HI|H<sub>2</sub>','µ(HF) = 6,36; µ(HCl) = 3,43; µ(HI) = 1,27 (·10<sup>-30</sup> C·m).'],
+[4,'Kovalentná väzba vznikne, ak je integrál prekrytia S','kladný|záporný|nulový|presne 1','Pri zápornom S sa hustota medzi jadrami zmenšuje (odpudzovanie), pri nulovom nenastáva žiadna interakcia.'],
+[4,'Trojitá kovalentná väzba je v molekule','N<sub>2</sub>|H<sub>2</sub>|etylénu H<sub>2</sub>C=CH<sub>2</sub>|HCl',''],
+[4,'Čo udáva väzbovosť (kovalencia) atómu?','počet väzbových elektrónových párov atómu v molekule|počet voľných elektrónových párov|počet protónov v jadre|elektronegativitu',''],
+[5,'Hybridné orbitály sp<sup>3</sup> zvierajú uhol','109°28′|120°|180°|90°','Tetraéder, napr. CH<sub>4</sub>.'],
+[5,'Atóm bóru v BF<sub>3</sub> má hybridizáciu','sp<sup>2</sup>|sp|sp<sup>3</sup>|sp<sup>3</sup>d','Trigonálna rovinná molekula s uhlami 120°.'],
+[5,'Molekula PCl<sub>5</sub> má tvar','trigonálnej bipyramídy|oktaédra|tetraédra|štvorca','Hybridizácia sp<sup>3</sup>d. Ekvatoriálne väzby sú kratšie (120°), axiálne dlhšie (180°).'],
+[5,'SF<sub>6</sub> (oktaéder) má hybridizáciu','sp<sup>3</sup>d<sup>2</sup>|sp<sup>3</sup>d|dsp<sup>2</sup>|sp<sup>3</sup>',''],
+[5,'Väzbový uhol H–N–H v amoniaku je','107,3°|109°28′|104,5°|120°','Voľný elektrónový pár deformuje tetraéder. Molekula má tvar trojbokej pyramídy.'],
+[5,'BeCl<sub>2</sub> je lineárna molekula, lebo Be používa orbitály','sp (180°)|sp<sup>2</sup> (120°)|sp<sup>3</sup> (109°28′)|dsp<sup>2</sup>',''],
+[5,'Polovodiče majú medzi valenčným a vodivostným pásom rozdiel','0,1 – 3 eV|viac ako 3 eV|0 eV (pásy sa prekrývajú)|viac ako 10 eV','Vodivosť sa zvyšuje teplom (termovodivosť), svetlom (fotovodivosť) a prímesami.'],
+[5,'Vodíková väzba sa uplatňuje, keď je vodík viazaný na','F, O alebo N|C alebo Si|kovy|vzácne plyny',''],
+[5,'Anomálne vysoký bod varu NEMAJÚ hydridy','IV. skupiny (CH<sub>4</sub>)|HF|H<sub>2</sub>O|NH<sub>3</sub>',''],
+[5,'Druhá elektrónová afinita kyslíka (O<sup>-</sup> + e<sup>-</sup> → O<sup>2-</sup>) je','záporná, energiu treba dodať|kladná, energia sa uvoľní|nulová|rovnaká ako prvá','A<sub>1</sub> = 1,48 eV, A<sub>2</sub> = −7,3 eV.'],
+[5,'Efektívny náboj Na v NaCl je +0,87 e. To dokazuje, že','100 % iónová väzba neexistuje|NaCl je kovalentná látka|Na má dva valenčné elektróny|väzba je kovová',''],
+[5,'Najväčšie hodnoty elektrónovej afinity majú','halogény|alkalické kovy|vzácne plyny|prechodné kovy',''],
+[6,'Stavová rovnica ideálneho plynu je','pV = nRT|pV = RT/n|p/V = nRT|pT = nRV','R = 8,314 J·K<sup>-1</sup>·mol<sup>-1</sup>.'],
+[6,'Izobarický dej (V/T = konšt.) opisuje podľa prednášky','Gay-Lussacov zákon|Boyleov-Mariottov zákon|Charlesov zákon|Avogadrov zákon',''],
+[6,'Izochorický dej (p/T = konšt.) opisuje podľa prednášky','Charlesov zákon|Gay-Lussacov zákon|Boyleov-Mariottov zákon|Daltonov zákon',''],
+[6,'Reálny plyn sa správa ako ideálny pri','nízkom tlaku a vysokej teplote|vysokom tlaku a nízkej teplote|vysokom tlaku a vysokej teplote|kritickej teplote',''],
+[6,'Kritická teplota je teplota,','nad ktorou látka neexistuje v kvapalnom skupenstve pri žiadnom tlaku|pri ktorej sú v rovnováhe tri skupenstvá|pri ktorej kvapalina vrie pri 101,325 kPa|pri ktorej sa plyn sám ochladí','Objasnil to T. Andrews štúdiom CO<sub>2</sub> (T<sub>k</sub> = 304,2 K).'],
+[6,'Teplota varu je teplota, pri ktorej','sa tlak nasýtených pár rovná vonkajšiemu tlaku|sa vyrovná rýchlosť topenia a tuhnutia|kvapalina sublimuje|tlak nasýtených pár je nulový',''],
+[6,'Tlak nasýtených pár NEZÁVISÍ od','množstva kvapaliny|teploty|druhu látky|veľkosti príťažlivých síl medzi molekulami',''],
+[6,'V trojnom bode vody','sú v rovnováhe všetky tri skupenstvá|končí krivka vyparovania|voda vrie pri 100 °C|existuje len plyn','Krivka vyparovania končí v kritickom bode. Sublimačná krivka môže pokračovať až k absolútnej nule.'],
+[6,'Diamant tvorí kryštály','atómové|iónové|molekulové|kovové','Kovalentné väzby v celom kryštáli: veľmi tvrdý, vysoká teplota topenia, nerozpustný.'],
+[6,'Jód, síra a fosfor tvoria kryštály','molekulové|atómové|iónové|vrstevnaté','Medzi molekulami pôsobia van der Waalsove sily: mäkké, prchavé, nízka teplota topenia.'],
+[6,'Jodid kademnatý CdI<sub>2</sub> je príkladom štruktúry','vrstevnatej|iónovej kubickej|atómovej|kovovej','Ľahko sa štiepi rovnobežne s vrstvami.'],
+[6,'Pojem základná bunka zaviedol pri štúdiu kalcitu (1789)','R. J. Haüy|A. Bravais|T. Andrews|C. von Linde',''],
+[6,'Lindeho cyklus (1895) sa používa na','skvapalňovanie plynov (vzduchu)|výrobu suchého ľadu|meranie tlaku pár|čistenie kovov',''],
+[6,'Amorfné látky možno považovať za','podchladené kvapaliny s veľkou viskozitou|monokryštály|polykryštály|plazmu',''],
+[7,'Uzavretá sústava','vymieňa s okolím energiu, ale nie látky|nevymieňa s okolím látky ani energiu|vymieňa s okolím látky aj energiu|vymieňa len látky',''],
+[7,'Ktorá veličina je intenzitná?','teplota|objem|hmotnosť|látkové množstvo','Intenzitné (nezávisia od množstva): p, T, povrchové napätie, koncentrácia. Extenzitné: V, n, m, povrch.'],
+[7,'Prvá veta termodynamická má tvar','ΔU = Q + W|H = U + pV|ΔG = ΔH − TΔS|Q = C·ΔT',''],
+[7,'Entalpia je definovaná vzťahom','H = U + pV|H = U − TS|H = Q + W|H = pV − U',''],
+[7,'Exotermická reakcia má','ΔH < 0 (teplo sa uvoľňuje)|ΔH > 0|ΔH = 0|ΔU > 0',''],
+[7,'„Tepelný efekt reakcie nezávisí od spôsobu jej priebehu, len od počiatočného a konečného stavu.“ To je zákon','Hessov (1840)|Lavoisierov-Laplaceov (1780)|Guldbergov-Waageov|nultá veta termodynamická',''],
+[7,'Prvý termochemický zákon (reakčné teplo priamej a spätnej reakcie sa líši len znamienkom) vyslovili','Lavoisier a Laplace (1780)|G. H. Hess|Helmholtz, Mayer a Joule|Le Chatelier a Braun',''],
+[7,'Zlučovacie teplo je zmena entalpie pri vzniku 1 molu zlúčeniny z','prvkov v štandardnom stave|iónov v roztoku|oxidov|plynných atómov',''],
+[7,'Nultá veta termodynamická hovorí, že','dve telesá v tepelnom kontakte nadobudnú rovnakú teplotu|ΔU = Q + W|entrópia izolovanej sústavy rastie|teplo nemožno úplne premeniť na prácu','Na nej je založené meranie teploty teplomermi.'],
+[7,'Teplo dodané sústave pri konštantnom objeme sa rovná','ΔU|ΔH|p·ΔV|nule',''],
+[7,'Na formulácii prvej vety termodynamickej sa podieľali','H. Helmholtz, R. Mayer a J. P. Joule|Lavoisier a Laplace|Clausius a Boltzmann|Le Chatelier a Braun','Princíp zachovania energie vyslovil už M. V. Lomonosov.'],
+[8,'Guldbergov-Waageov zákon vyjadruje vplyv na rýchlosť reakcie, ktorý má','koncentrácia reaktantov|teplota|katalyzátor|tlak',''],
+[8,'Arrheniova rovnica má tvar','k = A · e<sup>−Ea/RT</sup>|k = A · e<sup>RT/Ea</sup>|v = k[X][Y]|K = k<sub>1</sub>/k<sub>2</sub>','A je frekvenčný faktor, e<sup>−Ea/RT</sup> je Boltzmannov faktor.'],
+[8,'Zvýšenie teploty o 10 °C zvýši rýchlosť reakcie približne','2- až 4-krát|10-krát|o 10 %|100-krát',''],
+[8,'Katalyzátor','zrýchli ustálenie rovnováhy, ale nemení zloženie v rovnovážnom stave|posúva rovnováhu k produktom|zvyšuje aktivačnú energiu|sa reakciou spotrebuje','Tvorí s reaktantom nestály medziprodukt. Čiastkové reakcie majú nižšiu aktivačnú energiu.'],
+[8,'Látky, ktoré reakciu spomaľujú, sú','inhibítory (negatívne katalyzátory)|promótory|aktivátory|substráty',''],
+[8,'Teóriu aktivovaného komplexu (1935) vypracoval','H. Eyring|S. Arrhenius|J. J. Berzelius|C. M. Guldberg',''],
+[8,'Názov katalyzátor zaviedol','J. J. Berzelius|S. Arrhenius|H. Le Chatelier|W. Ostwald',''],
+[8,'Sterický (pravdepodobnostný) faktor P má hodnoty','10<sup>-7</sup> až 1|1 až 10<sup>7</sup>|presne 1|záporné',''],
+[8,'Vylučovacie reakcie sú reakcie, pri ktorých vznikajú','málo rozpustné (zrážanie) alebo prchavé produkty|komplexy|ióny H<sub>3</sub>O<sup>+</sup>|elektróny',''],
+[8,'Pri reakcii 1. poriadku polčas','nezávisí od počiatočnej koncentrácie (t<sub>½</sub> = ln 2 / k)|rastie s počiatočnou koncentráciou|klesá s počiatočnou koncentráciou|je vždy 1 s','Doplnené: tak prebieha aj rádioaktívny rozpad.'],
+[8,'Kinetiku heterogénnych reakcií určuje najmä','transport reaktantov k fázovému rozhraniu (difúzia, adsorpcia)|počet náhodných zrážok v plyne|len teplota|rovnovážna konštanta','Príklad: hrdzavenie železa vo vlhkej atmosfére.'],
+[9,'Hodnota rovnovážnej konštanty pre danú reakciu závisí len od','teploty|tlaku|koncentrácie reaktantov|prítomnosti katalyzátora',''],
+[9,'Veľká hodnota rovnovážnej konštanty znamená, že','rovnováha je posunutá na stranu produktov|rovnováha je posunutá k reaktantom|reakcia je rýchla|reakcia je endotermická',''],
+[9,'Princíp pohyblivej rovnováhy (1884 – 1886) vyslovili','Le Chatelier a Braun|Guldberg a Waage|Lavoisier a Laplace|Brönsted a Lowry',''],
+[9,'Pri exotermickej reakcii zvýšenie teploty posunie rovnováhu','k východiskovým látkam|k produktom|nijako|najprv k produktom, potom späť','Rovnováha sa posúva v smere deja, pri ktorom sa teplo pohlcuje.'],
+[9,'N<sub>2</sub> + 3 H<sub>2</sub> ⇌ 2 NH<sub>3</sub>: zvýšenie tlaku posunie rovnováhu','doprava k NH<sub>3</sub>|doľava|nijako|nedá sa určiť','Zo 4 molov plynu vznikajú 2 moly. Vyšší tlak podporí smer, v ktorom látkové množstvo klesá.'],
+[9,'Na katóde pri elektrolýze prebieha','redukcia|oxidácia|neutralizácia|hydrolýza','Na katódu sa privádzajú elektróny a častice ich prijímajú.'],
+[9,'K anóde putujú','anióny|katióny|elektróny v roztoku|neutróny',''],
+[9,'Odpor elektrolytov s rastúcou teplotou','klesá|rastie|nemení sa|najprv rastie, potom klesá','Pri kovových vodičoch odpor s teplotou rastie.'],
+[9,'Faradayove zákony elektrolýzy pochádzajú z rokov','1833 – 1834|1780|1909|1923',''],
+[9,'Disociačný stupeň silných elektrolytov sa blíži','k 1|k 0|k 0,5|k 14',''],
+[9,'Elektrolýzou sa vyrábajú najmä kovy','s najzápornejšími E° (Li, K, Ca, Mg, Al)|ušľachtilé (Au, Pt)|s kladným E° (Cu, Ag)|ortuť a olovo',''],
+[9,'Aktivitné koeficienty sa vo veľmi zriedených roztokoch blížia','k 1|k 0|k nekonečnu|k −1','Vtedy sa aktivita rovná koncentrácii.'],
+[10,'Brönstedova kyselina je','donor protónu|akceptor protónu|akceptor elektrónového páru|donor elektrónového páru',''],
+[10,'Lewisova kyselina je','akceptor elektrónového páru|donor elektrónového páru|donor protónu|látka uvoľňujúca OH<sup>-</sup>','Patria sem aj H<sup>+</sup>, Ag<sup>+</sup>, Fe<sup>3+</sup>. Lewisova teória spája acidobázické a redoxné reakcie.'],
+[10,'Konjugovaná zásada ku kyseline octovej je','CH<sub>3</sub>COO<sup>-</sup>|H<sub>3</sub>O<sup>+</sup>|OH<sup>-</sup>|CH<sub>3</sub>COOH<sub>2</sub><sup>+</sup>',''],
+[10,'V reakcii NH<sub>4</sub><sup>+</sup> + H<sub>2</sub>O ⇌ NH<sub>3</sub> + H<sub>3</sub>O<sup>+</sup> vystupuje NH<sub>4</sub><sup>+</sup> ako','kyselina|zásada|amfolyt|katalyzátor',''],
+[10,'Silné kyseliny majú disociačnú konštantu','rádovo 10<sup>-2</sup> a väčšiu|10<sup>-4</sup> až 10<sup>-2</sup>|menšiu ako 10<sup>-4</sup>|presne 1',''],
+[10,'Ktorá kyselina je slabá?','HCN|HCl|HNO<sub>3</sub>|HClO<sub>4</sub>','Slabé: H<sub>2</sub>CO<sub>3</sub>, H<sub>2</sub>S, H<sub>3</sub>BO<sub>3</sub>, HCN, H<sub>4</sub>SiO<sub>4</sub>.'],
+[10,'Ktorá kyselina je stredne silná?','H<sub>3</sub>PO<sub>4</sub>|HI|H<sub>2</sub>S|HClO<sub>4</sub>','Stredne silné: H<sub>2</sub>SO<sub>3</sub>, HF, H<sub>3</sub>PO<sub>4</sub>, HNO<sub>2</sub>.'],
+[10,'Vodíkový exponent pH zaviedol (1909)','S. P. Sörensen|S. Arrhenius|J. N. Brönsted|G. N. Lewis',''],
+[10,'Vodný roztok Na<sub>2</sub>CO<sub>3</sub> je','zásaditý|kyslý|neutrálny|amfotérny','Soľ slabej kyseliny a silnej zásady.'],
+[10,'Vodný roztok NH<sub>4</sub>NO<sub>3</sub> je','kyslý|zásaditý|neutrálny|pufer','Soľ silnej kyseliny a slabej zásady.'],
+[10,'Vodný roztok NaCl je','prakticky neutrálny|kyslý|zásaditý|tlmivý',''],
+[10,'Tlmivý roztok (pufer) obsahuje','slabú kyselinu a jej konjugovanú zásadu (soľ)|silnú kyselinu a silnú zásadu|len silný elektrolyt|indikátor a vodu',''],
+[10,'pH tlmivého roztoku sa zriedením prakticky nemení, lebo závisí od','pomeru koncentrácií soli a kyseliny|celkovej koncentrácie kyseliny|objemu roztoku|teploty varu',''],
+[10,'Pri titrácii slabej kyseliny silnou zásadou volíme indikátor s farebným prechodom','v alkalickej oblasti (pH > 7)|v kyslej oblasti|presne pri pH 7|bez prechodu',''],
+[10,'Súčin rozpustnosti AgCl je','K<sub>s</sub> = [Ag<sup>+</sup>][Cl<sup>-</sup>]|[AgCl]/[Ag<sup>+</sup>][Cl<sup>-</sup>]|[Ag<sup>+</sup>] + [Cl<sup>-</sup>]|[Ag<sup>+</sup>]/[Cl<sup>-</sup>]',''],
+[10,'Pridanie NaCl k nasýtenému roztoku AgCl','zníži rozpustnosť AgCl|zvýši rozpustnosť AgCl|nemá vplyv|rozpustí zrazeninu','Nadbytok spoločného iónu znižuje rozpustnosť. Využíva sa to v analytickej chémii.'],
+[10,'Presnosť stanovenia pH univerzálnym indikátorom je','najviac 0,2 jednotky pH|0,001 jednotky pH|2 jednotky pH|0,02 jednotky pH',''],
+[10,'Iónový súčin vody K<sub>v</sub> s rastúcou teplotou','stúpa|klesá|nemení sa|je vždy 10<sup>-14</sup>',''],
+[10,'Podľa Arrhenia je zásada látka, ktorá pri disociácii uvoľňuje','OH<sup>-</sup> ióny|H<sup>+</sup> ióny|elektrónové páry|protóny',''],
+[12,'Oxidácia je dej, pri ktorom atóm','odovzdáva elektróny a zvyšuje svoje oxidačné číslo|prijíma elektróny a znižuje oxidačné číslo|prijíma protón|odovzdáva protón',''],
+[12,'Atóm, ktorý sa oxiduje, je','redukovadlo|oxidovadlo|katalyzátor|ligand',''],
+[12,'V reakcii 2 Na + F<sub>2</sub> → 2 NaF je oxidovadlom','F<sub>2</sub>|Na|NaF|žiadna látka','Fluór prijíma elektróny (0 → −I), takže sa redukuje.'],
+[12,'Nernstova-Petersova rovnica má tvar','E = E° + (RT/zF) · ln(a<sub>ox</sub>/a<sub>red</sub>)|E = E° − zF/RT|E = h·ν|E = E° + log K',''],
+[12,'Silné oxidovadlá majú štandardný potenciál E°','veľký kladný|veľký záporný|blízky nule|vždy presne 1 V',''],
+[12,'KMnO<sub>4</sub> sa v silno kyslom prostredí redukuje na','Mn<sup>2+</sup> (5 e<sup>-</sup>)|MnO<sub>2</sub> (3 e<sup>-</sup>)|MnO<sub>4</sub><sup>2-</sup> (1 e<sup>-</sup>)|Mn (7 e<sup>-</sup>)','E° = 1,51 V. V slabo kyslom až zásaditom vzniká MnO<sub>2</sub>, v silno alkalickom MnO<sub>4</sub><sup>2-</sup>.'],
+[12,'Indikátorom pri manganometrii v kyslom prostredí je','samotný KMnO<sub>4</sub> (ružové sfarbenie)|škrobový maz|difenylamín|fenolftaleín',''],
+[12,'Ktorá látka je primárny štandard?','K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>|KMnO<sub>4</sub>|Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>|TiCl<sub>3</sub>','Primárnym štandardom je aj KBrO<sub>3</sub>. Roztoky KMnO<sub>4</sub> a tiosíranu treba štandardizovať.'],
+[12,'Indikátorom v jodometrii je','škrobový maz|metylová oranžová|murexid|feroín',''],
+[12,'Jodometrické stanovenia sa robia pri pH','< 8|> 10|presne 7|< 1','Pri vyššom pH I<sub>2</sub> disproporcionuje na I<sup>-</sup> a IO<sup>-</sup>.'],
+[12,'Fischerovo činidlo (I<sub>2</sub>, SO<sub>2</sub>, pyridín, metanol) slúži na stanovenie','vody|železa|chloridov|vápnika',''],
+[12,'Titanometria je výnimočná tým, že odmerným roztokom je','redukovadlo (TiCl<sub>3</sub>)|silné oxidovadlo|komplexón|zrážadlo','Titruje sa v inertnej atmosfére, lebo Ti<sup>3+</sup> sa ľahko oxiduje.'],
+[12,'Pri dichromatometrii sa ako indikátor používa','difenylamín (prvým nadbytkom zmodrie)|škrobový maz|samotný K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>|eriochrómová čerň T',''],
+[12,'Štandardný potenciál Ce<sup>4+</sup>/Ce<sup>3+</sup> je','1,61 V|0,54 V|1,33 V|−0,04 V',''],
+[12,'Pri bromatometrii sa indikátor (metylová oranžová) v bode ekvivalencie','nevratne odfarbí|zmodrie|sčervenie|vytvorí zrazeninu',''],
+[13,'Koordinačné číslo 6 zodpovedá usporiadaniu ligandov do tvaru','oktaédra|tetraédra|lineárneho|trojuholníka',''],
+[13,'Najčastejšie koordinačné číslo je','6|2|3|8','Časté je aj 4 (tetraéder). Koordinačné číslo 2 (lineárne) majú Cu<sup>I</sup>, Ag<sup>I</sup>, Au<sup>I</sup>, Hg<sup>II</sup>.'],
+[13,'Chelát obsahuje uzavretý kruh, ktorý je','päť- až šesťčlánkový|trojčlánkový|osemčlánkový|nekonečný',''],
+[13,'Ktorá skupina je aciskupina (kyslý charakter, viaže sa iónovou väzbou)?','–COOH|–NH<sub>2</sub>|=CO|=CS','Aciskupiny: –OH, –COOH, –SO<sub>3</sub>H. Cykloskupiny (zásadité): –NH<sub>2</sub>, =CO, =CS.'],
+[13,'Konštanta nestability komplexu je','prevrátená hodnota konštanty stability|súčin čiastkových konštánt|rovná konštante stability|iónový súčin',''],
+[13,'Celková konštanta stability komplexu ML<sub>n</sub> sa rovná','súčinu čiastkových konštánt k<sub>1</sub>·k<sub>2</sub>·…·k<sub>n</sub>|súčtu čiastkových konštánt|podielu k<sub>1</sub>/k<sub>n</sub>|1/k<sub>1</sub>',''],
+[13,'Chelatón 3 (komplexón) je','dvojsodná soľ EDTA, Na<sub>2</sub>H<sub>2</sub>Y|tiosíran sodný|dusičnan strieborný|chlorid ortuťnatý','S kovmi tvorí cheláty v pomere 1 : 1.'],
+[13,'Eriochrómová čerň T sa používa na stanovenie Mg, Zn, Cd pri pH','9 – 10 (amoniakálny pufer)|2 – 7|10 – 12|< 1',''],
+[13,'Murexid je vhodný na stanovenie Ca, Cd, Cu, Zn, Co, Ni pri pH','10 – 12|2 – 7|4 – 5|7',''],
+[13,'Pri argentometrii podľa Mohra je indikátorom','K<sub>2</sub>CrO<sub>4</sub> (červenohnedá zrazenina Ag<sub>2</sub>CrO<sub>4</sub>)|NH<sub>4</sub>Fe(SO<sub>4</sub>)<sub>2</sub>|fluoresceín|žiadny indikátor',''],
+[13,'Volhardova metóda využíva vznik','červeného komplexu [FeSCN]<sup>2+</sup>|červenohnedého Ag<sub>2</sub>CrO<sub>4</sub>|prvého zákalu|modrého škrobového komplexu',''],
+[13,'Liebigova metóda (stanovenie CN<sup>-</sup>) sa titruje','bez indikátora, do prvého zákalu|s K<sub>2</sub>CrO<sub>4</sub>|s eozínom|so škrobom',''],
+[13,'Ktorý katión tvorí s EDTA najstabilnejší komplex (z tabuľky)?','Bi<sup>3+</sup> (7,94·10<sup>27</sup>)|Ag<sup>+</sup>|Ca<sup>2+</sup>|Mg<sup>2+</sup>','Najmenej stabilný je komplex s Ag<sup>+</sup> (2·10<sup>7</sup>). Fe<sup>3+</sup> má 1,26·10<sup>25</sup>.'],
+[13,'Odmerným roztokom v merkurimetrii je','Hg(NO<sub>3</sub>)<sub>2</sub>|AgNO<sub>3</sub>|KSCN|Na<sub>2</sub>EDTA','Stanovujú sa Cl<sup>-</sup>, Br<sup>-</sup>, CN<sup>-</sup>, SCN<sup>-</sup>. Štandardnou látkou je NaCl.'],
+[13,'Centrálny ión v komplexe musí mať','voľné orbitály v elektrónovom obale|voľné elektrónové páry|záporný náboj|π-väzby','Ligand má voľné elektrónové páry alebo π-väzby.']
+];
+// doplňovačky: [téma, otázka, prijaté odpovede oddelené |, vysvetlenie]
+const F=[
+[1,'1 mol je také množstvo látky, ktoré obsahuje toľko častíc, koľko atómov je v ___ kg nuklidu <sup>12</sup>C.','0,012|0.012|12g|12 g','Presne 0,012 kg.'],
+[1,'Avogadrova konštanta N<sub>A</sub> = ___ mol<sup>-1</sup>','6,022·10^23|6,022.10^23|6,022x10^23|6,022*10^23|6,022e23|6,02·10^23|6,02.10^23|6,02e23|6,022 10^23|6,02 10^23',''],
+[1,'Látkové množstvo: n = m / ___','M','M je molová hmotnosť.'],
+[1,'Látkové množstvo: n = N / ___','NA|N_A','N<sub>A</sub> je Avogadrova konštanta.'],
+[1,'Nuklidy s rovnakým A a rôznym Z sú ___','izobary|izobar',''],
+[1,'Látka, ktorej všetky molekuly sú rovnaké druhom, počtom aj usporiadaním atómov, je chemické ___ (čistá látka).','indivíduum|individuum',''],
+[2,'Planckova konštanta h = ___ ·10<sup>-34</sup> J·s','6,626|6,63|6.626|6,6','Pozor, na slide je preklep „60626“.'],
+[2,'Energia fotónu: E = h · ___','ν|v|ni|nu|f|c/λ|c/lambda','ν je frekvencia (kmitočet). E = h·ν = h·c/λ.'],
+[2,'Náboj elektrónu Q<sub>e</sub> = ___ ·10<sup>-19</sup> C','-1,6|−1,6|1,6|-1,602|1,602|−1,602',''],
+[2,'Kvantá energie, ktoré atóm vyžiari alebo pohltí, sa nazývajú ___','fotóny|fotony',''],
+[2,'Kvantovú teóriu (1900), z ktorej vychádzal Bohr, vytvoril Max ___','Planck|Plank',''],
+[2,'Protóny a neutróny majú spoločný názov ___','nukleóny|nukleony',''],
+[2,'Ťažký vodík <sup>2</sup><sub>1</sub>H sa nazýva ___','deutérium|deuterium',''],
+[3,'Hlavné kvantové číslo sa označuje písmenom ___','n',''],
+[3,'Orbitály s l = 2 označujeme písmenom ___','d',''],
+[3,'Na jednom orbitáli môžu byť najviac ___ elektróny.','2|dva',''],
+[3,'Spinové kvantové číslo nadobúda hodnoty +½ a ___','-1/2|−1/2|-½|−½|-0,5',''],
+[3,'Elektrónové vrstvy n = 1 až 7 označujeme aj písmenami K, L, M, N, O, P, ___','Q',''],
+[3,'Počet hodnôt magnetického kvantového čísla pre dané l je ___','2l+1|2l + 1',''],
+[3,'Viditeľná oblasť spektra je 400 – ___ nm.','750|760',''],
+[3,'Séria čiar v spektre vodíka s prechodmi na n = 1 je ___ séria.','Lymanova|Lyman','Leží v UV oblasti.'],
+[3,'Vlnovú mechaniku a rovnicu pre vlnovú funkciu ψ vytvoril (1926) E. ___','Schrödinger|Schrodinger|Schroedinger',''],
+[3,'Valenčná sféra s 8 elektrónmi je veľmi stabilná. Hovoríme jej ___','oktet',''],
+[4,'Elektronegativita fluóru podľa Paulinga je ___','4|4,0|4.0',''],
+[4,'Nepolárna kovalentná väzba má Δx menšie ako ___','0,4|0.4',''],
+[4,'Väzbu bez rotačnej symetrie, ktorá vzniká prekrytím orbitálov kolmo na spojnicu jadier, označujeme ___','π|pí|pi',''],
+[4,'Energia potrebná na rozštiepenie väzby (v kJ·mol<sup>-1</sup>) je ___ energia.','väzbová|vazbova|disociačná',''],
+[4,'Schopnosť atómu priťahovať väzbové elektrónové páry sa nazýva ___','elektronegativita',''],
+[5,'Pri hybridizácii sp zvierajú hybridné orbitály uhol ___ °.','180',''],
+[5,'Molekula CH<sub>4</sub> má tvar ___','tetraédra|tetraéder|tetraedra|tetraeder|tetraédrický|tetraedricky',''],
+[5,'Pás, ktorý obsadzujú valenčné elektróny, je ___ pás.','valenčný|valencny',''],
+[5,'Izolátory majú zakázaný pás širší ako ___ eV.','3',''],
+[5,'Kvantitatívnou mierou schopnosti atómu odovzdať elektrón je ___ energia.','ionizačná|ionizacna',''],
+[5,'Teória molekulových orbitálov aplikovaná na systémy s veľkým počtom atómov (kovy) sa nazýva ___ teória.','pásová|pasova',''],
+[6,'Pri T = konšt. platí p · V = ___ (Boyleov-Mariottov zákon).','konšt|konst|konštanta|konstanta|const|konšt.',''],
+[6,'Krivka závislosti p od V pri stálej teplote sa nazýva ___','izoterma',''],
+[6,'Molová plynová konštanta R = ___ J·K<sup>-1</sup>·mol<sup>-1</sup>','8,314|8.314|8,31',''],
+[6,'Teplota varu sa udáva pri tlaku ___ kPa.','101,325|101.325|101,3',''],
+[6,'Štvrté skupenstvo látok (ionizované častice pri vysokých teplotách) je ___','plazma|plazmatické',''],
+[6,'Pevný CO<sub>2</sub> sa nazýva suchý ___','ľad|lad',''],
+[6,'Pri splnení prvých dvoch Bravaisových podmienok musí mať základná bunka ___ objem.','minimálny|minimalny|najmenší|najmensi',''],
+[7,'Sústava, ktorá s okolím nevymieňa látky ani energiu, je ___','izolovaná|izolovana',''],
+[7,'Entalpia: H = U + ___','pV|p·V|p*V',''],
+[7,'Pri konštantnom tlaku je dodané teplo Q<sub>p</sub> = ___','ΔH|dH|delta H|deltaH|zmena entalpie',''],
+[7,'Reakcia s ΔH > 0 je ___','endotermická|endotermicka',''],
+[7,'Q = C · ΔT. C je ___','tepelná kapacita|tepelna kapacita',''],
+[7,'Zlučovacie teplá sú v tabuľkách uvedené pri T = ___ K','298,15|298|298.15',''],
+[7,'Dej pri stálom objeme je ___ dej.','izochorický|izochoricky',''],
+[8,'Minimálna energia, ktorú musia mať molekuly pri zrážke, aby zreagovali, je ___ energia.','aktivačná|aktivacna',''],
+[8,'Arrhenius: k = A · exp(−E<sub>a</sub> / ___)','RT|R·T|R*T',''],
+[8,'Ak pri v = k[X][Y] zvýšime [X] 3-krát, rýchlosť sa zvýši ___-krát.','3|tri',''],
+[8,'Katalýza, pri ktorej katalyzátor tvorí samostatnú fázu, je ___ katalýza.','heterogénna|heterogenna',''],
+[8,'Difúziu opisujú ___ zákony.','Fickove|Fickove zakony|Fickov|Fick',''],
+[8,'Frekvenčný faktor A v Arrheniovej rovnici: A = P · ___','Z',''],
+[9,'Rovnovážna konštanta K<sub>c</sub> = k<sub>1</sub> / ___','k2|k_2',''],
+[9,'Pri elektrolýze na anóde prebieha ___','oxidácia|oxidacia',''],
+[9,'Faradayova konštanta F ≈ ___ C·mol<sup>-1</sup>','96485|96 485|96500|96 500|96490',''],
+[9,'Prevrátená hodnota merného odporu je merná vodivosť, inak ___','konduktivita',''],
+[9,'Jednotkou elektrickej vodivosti je ___','siemens|S',''],
+[9,'Aktivita: a = γ · ___','c',''],
+[9,'Prístroje na meranie prejdeného náboja založené na Faradayových zákonoch sú ___','coulometre|coulometer|kulometre',''],
+[9,'Podiel l/S pre vodivostnú nádobku sa nazýva ___ konštanta nádobky.','odporová|odporova',''],
+[10,'pH = −log [___]','H3O+|H3O|H+|H',''],
+[10,'Pri 25 °C je iónový súčin vody K<sub>v</sub> = ___','10^-14|1·10^-14|1.10^-14|1e-14|10-14|1x10^-14','Doplnené, v prezentácii hodnota nie je.'],
+[10,'pH + pOH = ___ (pri 25 °C)','14',''],
+[10,'Brönsted a Lowry publikovali svoju teóriu v roku ___','1923',''],
+[10,'Kyselina octová má pK<sub>A</sub> = ___','4,76|4.76|4,75',''],
+[10,'Reakcie, pri ktorých sa vymieňa protón medzi kyselinou a zásadou, sú ___','protolytické|protolyticke',''],
+[10,'Protolytická reakcia iónov rozpustenej soli s vodou sa nazýva ___','hydrolýza|hydrolyza',''],
+[10,'Henderson-Hasselbalch: pH = pK<sub>A</sub> + log(c<sub>soľ</sub> / c<sub>___</sub>)','kys|kyselina|kyseliny|HA|kyselin','Doplnené. Ukazuje, že pH pufru závisí len od pomeru koncentrácií.'],
+[12,'Atóm, ktorý sa redukuje, je ___','oxidovadlo',''],
+[12,'Oxidačné číslo kyslíka v CO<sub>2</sub> je ___','-II|−II|-2|−2',''],
+[12,'z v Nernstovej rovnici je počet vymenených ___','elektrónov|elektronov|e',''],
+[12,'Štandardný potenciál MnO<sub>4</sub><sup>-</sup>/Mn<sup>2+</sup> je ___ V.','1,51|1.51',''],
+[12,'Jodometria: oxidovadlá sa stanovujú po reakcii s nadbytkom I<sup>-</sup> titráciou odmerným roztokom tiosíranu ___','sodného|sodny|Na2S2O3',''],
+[12,'Titračná metóda s odmerným roztokom KBrO<sub>3</sub> sa volá ___','bromatometria',''],
+[13,'Počet jednodonorových ligandov v komplexe udáva ___ číslo.','koordinačné|koordinacne',''],
+[13,'Cyklický komplex s viacdonorovým ligandom sa nazýva ___','chelát|chelat',''],
+[13,'Odmerné roztoky chelatónu sa pripravujú bez ___','štandardizácie|standardizacie','Koncentrácia sa dá overiť na PbCl<sub>2</sub>.'],
+[13,'V argentometrii je štandardnou látkou ___','NaCl|chlorid sodný',''],
+[13,'Adsorpčné indikátory (fluoresceín, eozín, rodamín) sa používajú v argentometrii podľa ___','Fajansa|Fajans',''],
+[13,'Konštanta stability komplexu ML: K = [ML] / ([M]·[___])','L','']
+];
+const Q=[...M.map(([k,q,o,e],i)=>({id:'m'+i,k,t:'m',q,o:o.split('|'),e})),...F.map(([k,q,a,e],i)=>({id:'f'+i,k,t:'f',q,a:a.split('|'),e}))];
+
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const OB=[
+['1','1. prednáška','Základné pojmy a zákony',['Základné pojmy, zákony a zákonitosti','Stručná história chémie ako vedy','Chémia ako vedná disciplína – látka','Zákony: zákon stálych a násobných zlučovacích pomerov, zákon zachovania energie a hmotnosti, Avogadrov zákon','Sústava SI jednotiek','Základné veličiny – mól, mólová hmotnosť'],''],
+['2','2. prednáška','Stavba atómu',['Štruktúra atómov – spektrum atómu H','Elementárne častice – elektrón, protón, neutrón','Rádioaktivita – objav a jej dôsledky na životné prostredie','Modely atómov: Rutherfordov planetárny model, Bohrov model atómu'],''],
+['3','3. prednáška','Vlnová mechanika',['Výpočet vlastností atómov pomocou Bohrovho modelu (atómový polomer, ionizačný potenciál)','Základné pojmy vlnovej mechaniky','Orbitály v atóme vodíka','Kvantové čísla, spin','Elektrónová konfigurácia atómov'],''],
+['4','4. prednáška','Chemická väzba',['Chemická väzba','Klasická teória chemickej väzby, väzbový poriadok','Moderná teória chemickej väzby – molekula H<sub>2</sub>','Kovalentná väzba','Polarita kovalentnej väzby','Elektronegativita'],''],
+['5','5. prednáška','Molekulové orbitály, hybridizácia, ďalšie väzby',['Úvod do teórie molekulových orbitálov','Homonukleové dvojatómové molekuly','Hybridizácia a geometrická konformácia molekúl podľa teórie VSEPR','Iónová väzba','Kovová väzba','Medzimolekulové sily','Van der Waalsove sily','Vodíková väzba'],''],
+['6','6. prednáška','Skupenské stavy',['Skupenské stavy','Plynné skupenstvo, zákonitosti','Vplyv niektorých plynných látok na životné prostredie (skleníkový efekt, ozónová diera)','Kvapalné skupenstvo – vlastnosti. Voda ako základ života','Tuhé skupenstvo – kryštálové mriežky'],''],
+['7','7. prednáška','Energetika chemických dejov',['Vnútorná energia','Entalpia','Entrópia','Gibbsova energia','Reakčné teplo'],'Body sú pod nadpisom „Energetika chemických dejov“.'],
+['8','8. prednáška','Kinetika a rovnováha',['Rýchlosť chemických reakcií','Závislosť rýchlosti reakcie od koncentrácie reagujúcich látok. Závislosť rýchlosti reakcie od teploty','Katalýza','Poriadok reakcie. Reakcie prvého poriadku','Polčas rozpadu pri rádioaktívnych rozpadoch','Dynamická rovnováha chemických reakcií','Rovnovážna konštanta K a ovplyvňovanie chemickej rovnováhy'],''],
+['9','9. prednáška (PDF)','Chemická rovnováha',['Dynamická rovnováha chemických reakcií','Rovnovážna konštanta K','Chemická rovnováha a ovplyvňovanie chemickej rovnováhy'],''],
+['9e','9. prednáška (Word)','Elektrochémia',['Rovnováhy v roztokoch elektrolytov','Transportné deje v roztokoch elektrolytov','Rovnováhy v heterogénnych elektrochemických sústavách','Deje v heterogénnych elektrochemických sústavách'],'Dokument nemá samostatný obsah. Toto sú štyri oblasti elektrochémie, ktorými začína. Kapitoly: 9.1.1 Vedenie prúdu elektrolytmi, 9.1.2 Elektrolýza, 9.1.3 Vodivosť elektrolytov, 9.1.4 Silné a slabé elektrolyty, 9.1.5 Aktivita iónov.'],
+['10','10. prednáška','Teória kyselín a zásad',['Teória kyselín a zásad','Sila kyselín a zásad, disociačné konštanty','Ionizácia vody','Hydrolýza solí','Tlmivé roztoky (pufry)','Acidobázické indikátory','Súčin rozpustnosti'],''],
+['11','11. prednáška','Iónové rovnováhy',['Ionizácia vody','Hydrolýza solí','Tlmivé roztoky (pufry)','Acidobázické indikátory','Súčin rozpustnosti solí'],'Rovnaké body ako druhá polovica 10. prednášky.'],
+['12','12. prednáška','Redoxné reakcie',['Oxidačno-redukčné reakcie','Pojem oxidácie a redukcie','Oxidačné a redukčné činidlo','Význam redoxných dejov v životnom prostredí'],''],
+['13','13. prednáška','Komplexotvorné rovnováhy – konštanta stability, komplexné zlúčeniny',['Komplexotvorné reakcie','Komplexometria','Komplexotvorné rovnováhy a ich vyjadrovanie','Druhy komplexotvorných reakcií'],'Kapitoly 13.1 až 13.4.']
+];
+const SYL=['Základné pojmy, zákony a zákonitosti. Stručná história chémie ako vedy. Chémia ako vedná disciplína – látka (ZZH, ZZE, Avogadrov zákon, mól, mólová hmotnosť)','Štruktúra atómov – spektrum atómu H. Elementárne častice. Rádioaktivita. Modely atómov – Rutherfordov planetárny model, Bohrov model','Výpočet vlastností atómov pomocou Bohrovho modelu. Vlnová mechanika, orbitály v atóme H, kvantové čísla, spin, elektrónová konfigurácia. Periodická sústava prvkov, periodický zákon, periodicita vlastností','Chemická väzba. Klasická teória, väzbový poriadok. Moderná teória – molekula H<sub>2</sub>. Kovalentná väzba, polarita, elektronegativita','Úvod do teórie molekulových orbitálov. Homonukleové dvojatómové molekuly. Hybridizácia a VSEPR','Skupenské stavy. Plynné skupenstvo (skleníkový efekt, ozónová diera). Kvapalné skupenstvo, voda. Tuhé skupenstvo – kryštálové mriežky','Energetika chemických dejov – vnútorná energia, entalpia, entrópia, Gibbsova energia, reakčné teplo','Rýchlosť chemických reakcií, závislosť od koncentrácie a teploty. Katalýza. Poriadok reakcie, reakcie 1. poriadku. Polčas rozpadu','Dynamická rovnováha. Rovnovážna konštanta K a ovplyvňovanie rovnováhy','Kyseliny a zásady – Arrheniova a Brönstedova teória. Protolytické reakcie. Lewisova teória, autoprotolýza vody, pH. Sila kyselín','Iónové reakcie. Tlmivé roztoky. Solvolýza a hydrolýza solí. Súčin rozpustnosti','Oxidačno-redukčné reakcie. Oxidácia a redukcia, oxidačné a redukčné činidlo. Redoxné deje v životnom prostredí, elektrolýza','Komplexotvorné rovnováhy – konštanta stability, komplexné zlúčeniny'];
+const SIB={8:'9',9:'8',10:'11',11:'10'};
+const strip=h=>h.replace(/<[^>]+>/g,'');
+const sameL=(a,b)=>a[0]==b[0]||SIB[a[0]]==b[0];
+OB.forEach((L,li)=>L[3].forEach((it,j)=>{
+  const others=OB.filter(x=>!sameL(L,x));
+  if(j%2==0){
+    const d=shuf(others).slice(0,3).map(x=>x[1]);
+    Q.push({id:'o'+L[0]+'-'+j,k:'o',t:'m',q:`Do obsahu ktorej prednášky patrí bod „${it}“?`,o:[L[1],...d],e:`Obsah ${L[1]}: `+L[3].map(strip).join('; ')+'.'});
+  }else{
+    const pool=others.flatMap(x=>x[3]).filter(y=>!L[3].some(z=>strip(z).toLowerCase()==strip(y).toLowerCase()));
+    Q.push({id:'o'+L[0]+'-'+j,k:'o',t:'m',q:`Ktorý bod je v obsahu ${L[1].replace('prednáška','prednášky').replace(' (PDF)','').replace(' (Word)',' (elektrochémia)')}?`,o:[it,...shuf(pool).slice(0,3)],e:`Celý obsah: `+L[3].map(strip).join('; ')+'.'});
+  }
+}));
+
+const LAWS=[
+['Zákon zachovania hmotnosti','Lomonosov, Lavoisier (doplnené)','Súčet hmotností všetkých zložiek, ktoré sa zúčastňujú reakcie, je konštantný.',''],
+['Zákon zachovania energie','','Celková energia izolovanej sústavy zostáva počas prebiehajúcich dejov konštantná.',''],
+['Zákon stálych zlučovacích pomerov','J. L. Proust','Hmotnostný pomer prvkov (súčastí) danej zlúčeniny je vždy rovnaký a nezávisí od spôsobu jej prípravy.',''],
+['Zákon násobných zlučovacích pomerov','J. Dalton','Ak dva prvky tvoria navzájom viac zlúčenín, hmotnosti jedného prvku, ktoré sa zlučujú s rovnakým množstvom druhého prvku, sú v pomeroch malých celých čísel.',''],
+['Zákon stálych objemových pomerov','J. L. Gay-Lussac','Plyny sa zlučujú v objemových pomeroch, ktoré možno vyjadriť malými celými číslami, ak sa teplota a tlak nemenia.',''],
+['Avogadrov zákon','A. Avogadro','V rovnakých objemoch rôznych plynov a pár je za rovnakého tlaku a teploty rovnaký počet molekúl.',''],
+['Daltonova atómová teória','J. Dalton','Hmota sa skladá z nedeliteľných atómov. Atómy prvku majú rovnakú hmotnosť a vlastnosti. Zlúčeniny sú kombinácie rôznych atómov. Chemická reakcia je preskupenie atómov.','Neskôr upravená po objave subatomárnych častíc a izotopov.'],
+['Planckova kvantová teória','M. Planck, 1900','Energia sa vyžaruje a pohlcuje nespojito, v celistvých násobkoch elementárneho kvanta (fotónu).','E = h·ν = h·c/λ'],
+['Bohrove postuláty','N. Bohr, 1913','Elektrón sa pohybuje len po určitých stacionárnych dráhach (orbitách), pričom nevyžaruje energiu. Pri prechode medzi dráhami vyžiari alebo pohltí kvantum s energiou rovnou rozdielu energií dráh.','ΔE = h·ν'],
+['De Broglieho hypotéza','L. de Broglie, 1923','Všetky hmotné častice majú aj vlnové vlastnosti. Dokázala to difrakcia elektrónov na kryštáloch.','λ = h / (m·v) (doplnené)'],
+['Princíp neurčitosti','W. Heisenberg, 1926','Pri časticiach mikrosveta nemožno súčasne presne určiť polohu a rýchlosť (smer pohybu).',''],
+['Pauliho vylučovací princíp','W. Pauli','V žiadnom atóme nemôžu byť dva elektróny so všetkými štyrmi kvantovými číslami rovnakými. V jednom orbitáli sú najviac 2 elektróny s opačným spinom.',''],
+['Výstavbový princíp','','Elektróny obsadzujú orbitály v poradí rastúcej energie (pravidlo minimálnej energie).','1s < 2s < 2p < 3s < 3p < 4s ≈ 3d < 4p'],
+['Hundovo pravidlo','F. Hund','Orbitály s rovnakou (takmer rovnakou) energiou sa zapĺňajú tak, aby mal atóm maximálny počet nespárených elektrónov (pravidlo maximálnej multiplicity).',''],
+['Periodický zákon','D. I. Mendelejev (doplnené)','Vlastnosti prvkov sú periodickou funkciou ich protónového čísla.',''],
+['Boyleov-Mariottov zákon','izotermický dej, T = konšt.','Súčin tlaku a objemu daného množstva plynu je pri stálej teplote konštantný. Grafom je izoterma.','p·V = konšt.'],
+['Gay-Lussacov zákon','izobarický dej, p = konšt.','Objem plynu je za stáleho tlaku priamo úmerný termodynamickej teplote. Grafom je izobara.','V / T = konšt.'],
+['Charlesov zákon','izochorický dej, V = konšt.','Tlak plynu je za stáleho objemu priamo úmerný termodynamickej teplote. Grafom je izochora.','p / T = konšt.'],
+['Stavová rovnica ideálneho plynu','','Spája tlak, objem a teplotu plynu. Presne platí len pre ideálny plyn, reálny plyn sa mu blíži pri nízkom tlaku a vysokej teplote.','pV = nRT = (m/M)·RT'],
+['Nultá veta termodynamická','','Dve telesá (sústavy) v tepelnom kontakte nadobudnú rovnakú teplotu. Je na nej založené meranie teploty.','T<sub>A</sub> = T<sub>B</sub>'],
+['Prvá veta termodynamická','Helmholtz, Mayer, Joule','Dodané teplo Q a dodaná práca W zvyšujú vnútornú energiu sústavy. Pri stálom objeme Q<sub>V</sub> = ΔU, pri stálom tlaku Q<sub>p</sub> = ΔH.','ΔU = Q + W'],
+['Druhá veta, Gibbsova energia','doplnené','V izolovanej sústave entrópia pri samovoľných dejoch rastie. Dej pri stálom T a p prebieha samovoľne, ak ΔG < 0.','ΔG = ΔH − T·ΔS'],
+['1. termochemický zákon','A. L. Lavoisier a P. S. Laplace, 1780','Reakčné teplo priamej a protismernej reakcie je pri rovnakej teplote rovnaké, líši sa len znamienkom.',''],
+['2. termochemický zákon (Hessov)','G. H. Hess, 1840','Tepelný efekt reakcie nezávisí od spôsobu jej priebehu, len od počiatočného a konečného stavu.',''],
+['Guldbergov-Waageov zákon','zákon pôsobenia aktívnej hmoty','Rýchlosť reakcie je priamo úmerná súčinu koncentrácií reagujúcich látok.','v = k·[X]·[Y]'],
+['Arrheniova rovnica','S. Arrhenius, 1889','Rýchlostná konštanta rastie s teplotou exponenciálne. Pri zvýšení o 10 °C sa reakcia zrýchli približne 2- až 4-krát.','k = A·e<sup>−Ea/RT</sup>'],
+['Princíp pohyblivej rovnováhy','H. Le Chatelier a K. F. Braun, 1884 – 1886','Porušenie rovnováhy vonkajším pôsobením vyvolá v sústave zmeny, ktoré sa snažia účinok tohto pôsobenia zmenšiť (zamedziť mu).','vyššia T → smer endotermický; vyšší p → smer s menším n'],
+['1. Faradayov zákon','M. Faraday, 1833 – 1834','Hmotnosť látky premenenej na elektróde je priamo úmerná náboju, ktorý prešiel elektrolytom.','m = A·q = M·I·t / (z·F)'],
+['2. Faradayov zákon','M. Faraday','Hmotnosti rôznych látok premenených rovnakým nábojom sú navzájom chemicky ekvivalentné.','m<sub>1</sub>/m<sub>2</sub> = (M<sub>1</sub>/z<sub>1</sub>)/(M<sub>2</sub>/z<sub>2</sub>)'],
+['Ohmov zákon a odpor vodiča','','Odpor je konštanta úmernosti medzi napätím a prúdom. Odpor vodiča rastie s dĺžkou a klesá s prierezom.','U = R·I; R = ρ·l/S'],
+['Nernstova-Petersova rovnica','','Vyjadruje oxidačno-redukčnú schopnosť konjugovaného páru ox/red. Silné oxidovadlá majú veľké kladné E°.','E = E° + (RT/zF)·ln(a<sub>ox</sub>/a<sub>red</sub>)'],
+['Pravidlá hydrolýzy solí','','Silná kyselina + silná zásada: neutrálny roztok (NaCl). Silná kyselina + slabá zásada: kyslý (NH<sub>4</sub>NO<sub>3</sub>, FeCl<sub>3</sub>). Slabá kyselina + silná zásada: zásaditý (Na<sub>2</sub>CO<sub>3</sub>, Na<sub>2</sub>S). Slabá kyselina + slabá zásada: približne neutrálny (NH<sub>4</sub>CN).','']
+];
+
+const C1=[
+['Avogadrova konštanta','N<sub>A</sub>','6,022·10<sup>23</sup> mol<sup>-1</sup>','počet častíc v 1 mole'],
+['Atómová hmotnostná jednotka','u','1,6606·10<sup>-27</sup> kg','1/12 hmotnosti atómu <sup>12</sup>C (od roku 1961)'],
+['Molová plynová konštanta','R','8,314 J·K<sup>-1</sup>·mol<sup>-1</sup>','konštanta v stavovej rovnici pV = nRT'],
+['Planckova konštanta','h','6,626·10<sup>-34</sup> J·s','konštanta úmernosti medzi energiou a frekvenciou žiarenia, E = h·ν'],
+['Rýchlosť svetla vo vákuu','c','3,00·10<sup>8</sup> m·s<sup>-1</sup> <span class="add">doplnené</span>','v E = h·c/λ'],
+['Hmotnosť elektrónu','m<sub>e</sub>','9,11·10<sup>-31</sup> kg',''],
+['Náboj elektrónu','Q<sub>e</sub>','−1,6·10<sup>-19</sup> C','elementárny náboj'],
+['Faradayova konštanta','F','96 485 C·mol<sup>-1</sup> <span class="add">doplnené</span>','náboj 1 molu elektrónov, F = N<sub>A</sub>·e'],
+['Iónový súčin vody (25 °C)','K<sub>v</sub>','1,0·10<sup>-14</sup> <span class="add">doplnené</span>','[H<sub>3</sub>O<sup>+</sup>]·[OH<sup>-</sup>], s teplotou stúpa'],
+['Normálny tlak','p','101,325 kPa','tlak, pri ktorom sa udáva teplota varu'],
+['Štandardná teplota','T','298,15 K (25 °C)','teplota pre tabuľkové zlučovacie teplá'],
+['Molový objem plynu (0 °C, 101,325 kPa)','V<sub>m</sub>','22,41 dm<sup>3</sup>·mol<sup>-1</sup> <span class="add">doplnené</span>',''],
+['Debye (jednotka dipólového momentu)','D','3,33·10<sup>-30</sup> C·m','na slide ako 0,33·10<sup>-29</sup> C·m'],
+['Elektronegativita (Pauling)','x','F 4,0; Cs, Fr 0,7','najvyššia a najnižšia hodnota'],
+['Hranice pre typ väzby','Δx','< 0,4 · 0,4 – 1,7 · > 1,7','nepolárna · polárna · iónová'],
+['Kritická teplota CO<sub>2</sub>','T<sub>k</sub>','304,2 K (p<sub>k</sub> = 7 397 kPa)','He má T<sub>k</sub> len 5,2 K']
+];
+const C2=[
+['Rýchlostná konštanta','v = k·[X]·[Y]','Rýchlosť reakcie pri jednotkových koncentráciách. Zahŕňa, že len časť zrážok vedie k produktom. Pri danej teplote je stála, s teplotou rastie (Arrhenius).'],
+['Rovnovážna konštanta','K<sub>c</sub> = [B<sub>3</sub>][B<sub>4</sub>] / [B<sub>1</sub>][B<sub>2</sub>] = k<sub>1</sub>/k<sub>2</sub>','Podiel súčinu rovnovážnych koncentrácií produktov a reaktantov. Závisí len od teploty. Veľká K: rovnováha je posunutá k produktom, malá K: k reaktantom.'],
+['Disociačná konštanta','K<sub>A</sub> = [H<sub>3</sub>O<sup>+</sup>][A<sup>-</sup>] / [HA]','Rovnovážna konštanta disociácie slabej kyseliny (alebo zásady). Čím je väčšia, tým silnejší je elektrolyt. Silné ≥ 10<sup>-2</sup>, stredne silné 10<sup>-4</sup> – 10<sup>-2</sup>, slabé < 10<sup>-4</sup>.'],
+['Iónový súčin vody','K<sub>v</sub> = [H<sub>3</sub>O<sup>+</sup>][OH<sup>-</sup>]','Súčin aktivít (koncentrácií) H<sub>3</sub>O<sup>+</sup> a OH<sup>-</sup> vo vode a zriedených roztokoch je pri danej teplote konštantný. S teplotou stúpa.'],
+['Súčin rozpustnosti','K<sub>s</sub> = [Ag<sup>+</sup>][Cl<sup>-</sup>]','Rovnovážna konštanta nasýteného roztoku málo rozpustného elektrolytu (aktivita tuhej fázy = 1). Ak súčin koncentrácií iónov prekročí K<sub>s</sub>, látka sa zráža.'],
+['Konštanta stability komplexu','K = [ML] / [M][L]; β<sub>n</sub> = k<sub>1</sub>·k<sub>2</sub>·…·k<sub>n</sub>','Čím je väčšia, tým viac je rovnováha posunutá ku komplexu. Prevrátená hodnota je konštanta nestability. Podmienená β′ zohľadňuje vedľajšie reakcie (napr. pH).'],
+['Elektrochemický ekvivalent','A = M / (z·F)','Hmotnosť látky vylúčenej nábojom 1 C (1. Faradayov zákon: m = A·q).'],
+['Odporová konštanta nádobky','C = l / S','Podiel vzdialenosti elektród a ich plochy. Určí sa meraním roztoku so známou mernou vodivosťou.'],
+['Disociačný stupeň','α = n<sub>dis</sub> / n<sub>celk</sub>','Aká časť elektrolytu je disociovaná. Silné elektrolyty α → 1, slabé α ≪ 1.'],
+['Aktivitný koeficient a iónová sila','a = γ·c; I = ½ Σ c<sub>i</sub>z<sub>i</sub><sup>2</sup>','γ sa zmenšuje s rastúcou koncentráciou a nábojom iónov. V nekonečne zriedených roztokoch γ → 1. Iónová sila meria intenzitu elektrických polí iónov.'],
+['Tepelná kapacita','Q = C·ΔT','Konštanta úmernosti medzi dodaným teplom a zvýšením teploty sústavy (J·K<sup>-1</sup>).'],
+['Frekvenčný a sterický faktor','A = P·Z','A je úmerný počtu zrážok za sekundu. P (10<sup>-7</sup> – 1) zohľadňuje priaznivú orientáciu zložitejších molekúl.']
+];
+
+const LEC=[
+[1,'Základné pojmy a zákony',['Chémia skúma vlastnosti, štruktúru a kvalitatívne zmeny látok. Hlavným predmetom výskumu sú chemické reakcie.','<b>Fyzikálny dej</b>: látka sa nemení (odparovanie, skupenské zmeny). <b>Chemický dej</b>: mení sa zloženie a usporiadanie (fotosyntéza). Hraničný prípad je adsorpcia.','Látky delíme na <b>chemické indivíduá</b> (prvky a nuklidy, zlúčeniny) a <b>zmesi</b> (homogénne: roztok NaCl, zmes plynov; heterogénne: koloidy, suspenzie). Zložky zmesi sa dajú oddeliť fyzikálne.','<b>Nuklid</b>: atómy s rovnakým Z, A aj energetickým stavom jadra. Izotopy: rovnaké Z. Izobary: rovnaké A. Izotony: rovnaký počet neutrónov (A − Z).','V prírode je 329 nuklidov (273 stabilných, 56 rádioaktívnych). 20 prvkov je mononuklidových.','Stechiometrické koeficienty zabezpečujú rovnosť počtu a druhu atómov (a nábojov) na oboch stranách rovnice.','u = 1/12 m(<sup>12</sup>C) = 1,66·10<sup>-27</sup> kg. A<sub>r</sub> a M<sub>r</sub> sú bezrozmerné.','<b>Mol</b>: toľko častíc, koľko atómov je v 0,012 kg <sup>12</sup>C. n = N/N<sub>A</sub> = m/M.']],
+[2,'Stavba atómu a modely',['Atóm má rozmer asi 10<sup>-10</sup> m a skladá sa z kladného jadra (protóny a neutróny, teda nukleóny) a obalu zo záporných elektrónov.','Zápis <sup>A</sup><sub>Z</sub>X: Z je protónové číslo, A nukleónové číslo. Vodík má izotopy prócium, deutérium a trícium.','Izotopy sa oddeľujú fyzikálne: frakčnou destiláciou, difúziou, skvapalňovaním, termodifúziou.','<b>Thomson</b>: 1897 objavil elektrón (m<sub>e</sub> = 9,11·10<sup>-31</sup> kg, Q = −1,6·10<sup>-19</sup> C). Model z roku 1904 je „stacionárny“: kladný náboj je rozložený po celom atóme. Nobelova cena za fyziku 1906.','<b>Rutherford</b> (1911 – 1912): planetárny model. Jadro je 10<sup>4</sup> – 10<sup>5</sup>-krát menšie ako atóm a nesie 99 % hmotnosti. Model zlyhal, lebo obiehajúci elektrón by vyžaroval spojito, ale spektrá sú čiarové.','Rutherford zaviedol pojmy α, β, γ lúče a polčas rozpadu, dostal Nobelovu cenu za chémiu 1908 a ako prvý premenil dusík na kyslík. Nesie po ňom meno prvok rutherfordium (Rf, Z = 104).','<b>Bohr</b> (1913): kvantový model vodíka. Elektrón je na stacionárnych dráhach a energiu mení len skokom, ΔE = h·ν. Vychádzal z Planckovej teórie (1900). Einstein potvrdil kvantovanie fotoefektom (1905).','Nedostatky Bohrovho modelu: nevysvetlí zložitejšie atómy ani väzbu. Sommerfeld (1915) pridal eliptické dráhy. Kvantovú mechaniku vytvorili v rokoch 1924 – 1927 de Broglie, Schrödinger, Heisenberg a Born.','Neutrón objavil Chadwick (1932).']],
+[3,'Spektrum vodíka a kvantové čísla',['<b>Spojité spektrum</b> dáva rozžeravená tuhá látka (VIS 400 – 750 nm). <b>Čiarové spektrum</b> dáva výbojka. Polohy čiar sú charakteristické pre prvok.','Série vodíka: <b>Lyman</b> (n = 1, UV), <b>Balmer</b> (n = 2, VIS), <b>Paschen</b> (n = 3, IR), <b>Brackett</b> (n = 4), <b>Pfund</b> (n = 5).','Bohrov model zlyhal pri viacelektrónových atómoch a pri Zeemanovom jave (štiepenie čiar v magnetickom poli).','Žiarenie má dualistický charakter: časticový (fotoefekt) aj vlnový (lom, interferencia). De Broglie (1923) rozšíril vlnové vlastnosti na všetky častice.','Heisenberg (1926): princíp neurčitosti. Schrödinger (1926): vlnová rovnica. Pravdepodobnosť výskytu elektrónu P = |ψ|<sup>2</sup>, orbitál je oblasť jeho výskytu.','<b>n</b> = 1 – 7 (K – Q): energia a veľkosť. <b>l</b> = 0 … n−1 (s, p, d, f): tvar. <b>m</b> = −l … +l (2l + 1 hodnôt): orientácia. <b>s</b> = ±½: spin.','s je guľa (1 orbitál), p činka (3, od n = 2), d (5, od n = 3), f (7, od n = 4).','Obsadzovanie orbitálov: výstavbový princíp, Pauliho princíp, Hundovo pravidlo. Poradie: 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p.','Valenčné elektróny určujú chemické vlastnosti. Oktet (pri héliu 2 elektróny) je stabilný. Pre viacelektrónové atómy sa používajú približné metódy (Hartree-Fock, Slater).']],
+[4,'Chemická väzba',['Väzba vzniká, ak sa pri jej vzniku uvoľní energia. Najstabilnejšia je tá, pri ktorej sa uvoľní najviac. Charakterizuje ju <b>dĺžka</b> (nm) a <b>väzbová energia</b> (kJ·mol<sup>-1</sup>).','História: Dalton (atómová teória), Berzelius (1812, elektrochemická teória), Frankland (1852, valencia), Kossel (1915, iónová väzba odovzdaním elektrónov), Lewis (1916, spoločné elektrónové páry).','Podmienky vzniku väzby: valenčné orbitály sa prekrývajú a vznikajú väzbové elektrónové páry. Počet väzbových párov je kovalencia.','<b>Elektronegativita</b> je schopnosť atómu priťahovať väzbové elektróny. Podľa Paulinga má F 4,0, Cs a Fr 0,7.','Kovalentnú väzbu tvoria dva elektróny s antiparalelnými spinmi. Má smerový charakter. Jednoduchá je H–H, dvojitá v etyléne, trojitá v N<sub>2</sub>.','Δx < 0,4 nepolárna, 0,4 – 1,7 polárna, > 1,7 iónová.','Dipólový moment µ = Q·l, vektor smerujúci od – ku +. Platí µ(HF) > µ(HCl) > µ(HI).','Integrál prekrytia S > 0 znamená väzbu, S < 0 odpudzovanie, S = 0 žiadnu interakciu. Väzba <b>σ</b> leží na spojnici jadier a je rotačne symetrická, väzba <b>π</b> vzniká prekrytím kolmo na spojnicu.','Klasické hraničné typy väzby: kovalentná, iónová, kovová.']],
+[5,'Hybridizácia, iónová, kovová väzba, medzimolekulové sily',['Pravidlá hybridizácie: počet hybridných orbitálov sa rovná počtu pôvodných, kombinujú sa len orbitály s blízkou energiou a hybridizácia mení tvar orbitálov (väzby sú pevnejšie).','<b>sp</b> 180° (BeCl<sub>2</sub>), <b>sp<sup>2</sup></b> 120° (BF<sub>3</sub>), <b>sp<sup>3</sup></b> 109°28′ (CH<sub>4</sub>), <b>sp<sup>3</sup>d</b> trigonálna bipyramída (PCl<sub>5</sub>), <b>sp<sup>3</sup>d<sup>2</sup></b> oktaéder (SF<sub>6</sub>), <b>d<sup>2</sup>sp<sup>3</sup></b> [Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>, <b>dsp<sup>2</sup></b> štvorec.','NH<sub>3</sub>: sp<sup>3</sup> s voľným párom, uhol 107,3°, trojboká pyramída. CH<sub>2</sub>F<sub>2</sub>: F–C–F 108°, H–C–H 112°.','Iónová väzba (Kossel): M − ne<sup>-</sup> → M<sup>n+</sup>, X + ne<sup>-</sup> → X<sup>n-</sup>. Platí I<sub>1</sub> < I<sub>2</sub> < I<sub>3</sub>. Najväčšiu elektrónovú afinitu majú halogény. Druhá afinita je záporná (O: +1,48 a −7,3 eV).','100 % iónová väzba neexistuje: efektívny náboj Na v NaCl je len +0,87. Príčinou je polarizačný účinok iónov.','Kovová väzba: extrémne delokalizované elektróny, pásová teória. Vodiče majú prekrytý valenčný a vodivostný pás, polovodiče rozdiel 0,1 – 3 eV, izolátory viac ako 3 eV.','Medzimolekulové sily sú asi 10-krát slabšie ako kovalentná väzba: van der Waalsove sily a vodíkové väzby.','<b>Vodíková väzba</b> X–H···Y, kde X a Y sú F, O alebo N. Spôsobuje anomálne vysoký bod varu HF, H<sub>2</sub>O a NH<sub>3</sub> (pri IV. skupine sa neprejavuje).']],
+[6,'Skupenské stavy',['Skupenstvá: plynné, kvapalné, pevné a plazma. Skupenstvo závisí od T, p a súdržných síl.','Ideálny plyn: veľké vzdialenosti medzi molekulami, žiadne interakcie, chaotický pohyb a pružné zrážky, E<sub>k</sub> úmerná T. Kinetickú teóriu vytvorili Clausius, Maxwell, Gibbs a Boltzmann.','pV = nRT. Boyle-Mariotte (T konšt.), Gay-Lussac (p konšt., V/T), Charles (V konšt., p/T). Reálny plyn sa blíži ideálnemu pri nízkom p a vysokej T.','Skvapalňovanie plynov: Faraday (1823), Pictet a Cailletet (1877, kyslík), Linde (1895). Andrews zaviedol kritickú teplotu, nad ktorou plyn nemožno skvapalniť. Pomáha aj Jouleov-Thomsonov efekt.','<b>Tlak nasýtených pár</b> závisí od látky a teploty, nie od množstva kvapaliny. Teplota varu je stav, keď p<sub>nas</sub> = vonkajší tlak (udáva sa pri 101,325 kPa).','Fázový diagram vody: krivka vyparovania (končí v kritickom bode), sublimačná krivka, krivka topenia, trojný bod (rovnováha troch fáz).','Tuhé látky sú kryštalické alebo amorfné (podchladené kvapaliny). Haüy (1789, kalcit 74°55′) zaviedol základnú bunku. Bravaisove podmienky: rovnaká súmernosť, čo najviac pravých uhlov, minimálny objem. Parametre bunky sú a, b, c, α, β, γ.','Kryštály: <b>iónové</b> (NaCl: tvrdé, krehké, vysoká t.t., rozpustné vo vode), <b>atómové</b> (diamant: najtvrdšie, nerozpustné), <b>molekulové</b> (I<sub>2</sub>, S, P: mäkké, prchavé), <b>kovové</b> a <b>vrstevnaté</b> (CdI<sub>2</sub>: štiepateľné).','Vplyv plynov na životné prostredie: skleníkový efekt, ozónová diera.']],
+[7,'Termodynamika',['Termodynamika rieši, či reakcia môže prebehnúť samovoľne a aký bude maximálny výťažok. Stačí jej počiatočný a konečný stav.','Sústava je <b>izolovaná</b> (nevymieňa nič), <b>uzavretá</b> (vymieňa energiu) alebo <b>otvorená</b> (vymieňa látky aj energiu). Ďalej homogénna alebo heterogénna, jednozložková alebo viaczložková.','Intenzitné veličiny: p, T, povrchové napätie, koncentrácia. Extenzitné: V, n, m, povrch.','Deje: izotermický, izobarický, izochorický, adiabatický (bez výmeny tepla).','Formy energie: tepelná Q = C·ΔT, objemová −W = p·ΔV, povrchová W = σ·ΔA, elektrická W = q·E, kde q = I·t. Spoločná jednotka je joule.','Nultá veta: T<sub>A</sub> = T<sub>B</sub>. Prvá veta: ΔU = Q + W (Helmholtz, Mayer, Joule). Q<sub>V</sub> = ΔU. H = U + pV, Q<sub>p</sub> = ΔH. U a H sú stavové a extenzitné veličiny.','Exotermická reakcia má ΔH < 0, endotermická ΔH > 0.','1. termochemický zákon: Lavoisier a Laplace (1780). 2. termochemický zákon: Hess (1840).','Zlučovacie teplo: vznik 1 molu zlúčeniny z prvkov (298,15 K). Spaľovacie teplo: úplné spálenie 1 molu v nadbytku O<sub>2</sub>. Pri údaji treba uviesť rovnicu, skupenstvá a teplotu.','<span class="add">doplnené</span> Entrópia S je miera neusporiadanosti. Gibbsova energia ΔG = ΔH − TΔS, pričom ΔG < 0 znamená samovoľný dej.']],
+[8,'Kinetika a katalýza',['Kinetika skúma rýchlosť a mechanizmus reakcií, termodynamika len počiatočný a konečný stav.','Typy reakcií: protolytické (protón), redoxné (elektróny), vylučovacie (zrazenina alebo prchavý produkt), komplexotvorné. Ďalej exo- a endotermické, homogénne a heterogénne.','Rýchlosť závisí od koncentrácie, teploty a katalyzátora. Heterogénnu kinetiku riadi difúzia (Fickove zákony) a adsorpcia.','<b>Guldberg-Waage</b>: v = k[X][Y]. Rýchlostná konštanta k je pri danej teplote stála.','Zvýšenie teploty o 10 °C zrýchli reakciu 2- až 4-krát. Arrhenius (1889): k = A·e<sup>−Ea/RT</sup>, A = P·Z, kde P je 10<sup>-7</sup> – 1.','Eyring (1935): aktivovaný komplex. Aktivačná energia je výška bariéry a je približne polovicou väzbovej energie. Rozdiel energií reaktantov a produktov je ΔH.','<b>Katalyzátor</b> (Berzelius) sa reakciou nespotrebuje. Tvorí medziprodukt (A + K → AK, AK + B → AB + K), čím znižuje E<sub>a</sub>. Nemení zloženie v rovnováhe. Inhibítory reakciu spomaľujú. Katalýza je homogénna alebo heterogénna.','<span class="add">doplnené</span> Reakcia 1. poriadku: v = k[A], polčas t<sub>½</sub> = ln 2/k nezávisí od počiatočnej koncentrácie. Takto prebieha rádioaktívny rozpad.']],
+[9,'Chemická rovnováha a elektrochémia',['Väčšina reakcií je vratná. V rovnováhe sa v<sub>1</sub> = v<sub>2</sub> a koncentrácie sa už nemenia (dynamická rovnováha).','K<sub>c</sub> = k<sub>1</sub>/k<sub>2</sub> závisí len od teploty. Zvýšenie koncentrácie reaktantu alebo odoberanie produktu posúva reakciu doprava.','<b>Le Chatelier a Braun</b>: vyššia T posúva rovnováhu v smere endotermickom, vyšší tlak v smere menšieho látkového množstva plynov.','Elektrolyty vedú prúd pohybom iónov. Ich odpor s teplotou klesá, kým odpor kovov rastie.','<b>Anóda</b>: putujú k nej anióny, prebieha oxidácia. <b>Katóda</b>: putujú k nej katióny, prebieha redukcia.','Faraday (1833 – 1834): m = M·I·t/(z·F). Na tomto princípe pracujú coulometre. Elektrolýza sa používa na výrobu Li, K, Ca, Ba, Mg, Al, na čistenie kovov a pokovovanie.','Vodivosť: R = ρ·l/S, konduktivita κ = 1/ρ (siemens), C = l/S, molová vodivosť Λ = κ/c, medzná vodivosť Λ<sub>∞</sub> pri nekonečnom zriedení.','Silné elektrolyty majú α → 1 (soli, väčšina anorganických kyselín a zásad), slabé α ≪ 1 (opisuje ich disociačná konštanta). Arrhenius ukázal, že disociácia je vratná.','Aktivita a = γ·c, iónová sila I = ½ Σ c<sub>i</sub>z<sub>i</sub><sup>2</sup>.']],
+[10,'Kyseliny, zásady, pH, pufre, súčin rozpustnosti (prednášky 10 a 11)',['<b>Arrhenius</b>: kyselina uvoľňuje H<sup>+</sup>, zásada OH<sup>-</sup>. Neutralizácia je H<sup>+</sup> + OH<sup>-</sup> → H<sub>2</sub>O.','<b>Brönsted a Lowry</b> (1923): kyselina je donor protónu, zásada akceptor. Tvoria konjugované páry a reakcie sú protolytické (napr. CH<sub>3</sub>COOH + H<sub>2</sub>O ⇌ CH<sub>3</sub>COO<sup>-</sup> + H<sub>3</sub>O<sup>+</sup>).','<b>Lewis</b>: kyselina je akceptor elektrónového páru (aj Ag<sup>+</sup>, Fe<sup>3+</sup>), zásada donor. Teória spája acidobázické a redoxné reakcie.','Sila kyselín: silné ≥ 10<sup>-2</sup> (HClO<sub>4</sub>, HI, HBr, H<sub>2</sub>SO<sub>4</sub>, HCl, HNO<sub>3</sub>), stredne silné 10<sup>-4</sup> – 10<sup>-2</sup> (H<sub>2</sub>SO<sub>3</sub>, HF, H<sub>3</sub>PO<sub>4</sub>, HNO<sub>2</sub>), slabé < 10<sup>-4</sup> (H<sub>2</sub>CO<sub>3</sub>, H<sub>2</sub>S, H<sub>3</sub>BO<sub>3</sub>, HCN). Kyselina octová má pK<sub>A</sub> 4,76, amoniak pK<sub>B</sub> 4,75.','Viacsýtne kyseliny disociujú postupne: K<sub>1</sub> > K<sub>2</sub> > …','Autoprotolýza vody: H<sub>2</sub>O + H<sub>2</sub>O ⇌ H<sub>3</sub>O<sup>+</sup> + OH<sup>-</sup>. K<sub>v</sub> s teplotou rastie. pH = −log[H<sub>3</sub>O<sup>+</sup>] zaviedol Sörensen (1909).','Hydrolýza solí: pozri štyri pravidlá v sekcii Zákony.','<b>Pufer</b> je slabá kyselina so svojou soľou (konjugovanou zásadou). pH závisí od pomeru c<sub>soľ</sub>/c<sub>kys</sub>, preto sa zriedením nemení. Pridané H<sub>3</sub>O<sup>+</sup> zachytí A<sup>-</sup>, pridané OH<sup>-</sup> zachytí HA.','Indikátory: univerzálne (presnosť 0,2 pH). Pri titrácii sa stred farebného prechodu má zhodovať s pH v bode ekvivalencie (slabá kyselina so silnou zásadou: prechod v alkalickej oblasti).','<b>Súčin rozpustnosti</b> K<sub>s</sub> = [Ag<sup>+</sup>][Cl<sup>-</sup>]. Ak sa prekročí, látka sa zráža. Nadbytok spoločného iónu rozpustnosť znižuje.']],
+[12,'Redoxné reakcie a titrácie',['Redoxná reakcia mení oxidačné čísla atómov. Oxidácia a redukcia vždy prebiehajú spolu.','<b>Oxidácia</b>: odovzdanie elektrónov a zvýšenie oxidačného čísla. Látka, ktorá sa oxiduje, je <b>redukovadlo</b>. <b>Redukcia</b>: prijatie elektrónov a zníženie oxidačného čísla. Látka, ktorá sa redukuje, je <b>oxidovadlo</b>.','Príklady: C<sup>0</sup> + O<sub>2</sub><sup>0</sup> → C<sup>IV</sup>O<sub>2</sub><sup>-II</sup>, 2 Na<sup>0</sup> + F<sub>2</sub><sup>0</sup> → 2 Na<sup>I</sup>F<sup>-I</sup>. V prírode sú to horenie a korózia.','Nernst-Peters: E = E° + (RT/zF)·ln(a<sub>ox</sub>/a<sub>red</sub>). Veľké kladné E° znamená silné oxidovadlo. Bod ekvivalencie sa zistí redoxným indikátorom alebo potenciometricky (Pt a kalomelová elektróda).','<b>Manganometria</b> (KMnO<sub>4</sub>, H<sub>2</sub>SO<sub>4</sub>): MnO<sub>4</sub><sup>-</sup> + 5e<sup>-</sup> + 8H<sup>+</sup> → Mn<sup>2+</sup>, 1,51 V. KMnO<sub>4</sub> je sám indikátorom (ružová farba). Štandardizuje sa na kyselinu šťaveľovú, Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> alebo As<sub>2</sub>O<sub>3</sub>.','<b>Dichromatometria</b>: K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> je primárny štandard, Cr<sup>3+</sup>, 1,33 V, indikátor difenylamín (zmodrie).','<b>Jodometria</b>: I<sub>2</sub>/I<sup>-</sup> 0,54 V, odmerný roztok Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>, pH < 8, indikátor škrobový maz. Fischerovo činidlo (I<sub>2</sub>, SO<sub>2</sub>, pyridín, metanol) stanovuje vodu.','<b>Bromatometria</b>: KBrO<sub>3</sub> je primárny štandard, 1,42 V, prostredie HCl, metylová oranžová sa odfarbí. <b>Cerimetria</b>: Ce<sup>4+</sup>, 1,61 V, indikátory feroín a erioglaucín. <b>Titanometria</b>: TiCl<sub>3</sub> je redukovadlo, titruje sa v inertnej atmosfére, indikátor metylénová modrá.']],
+[13,'Komplexy a komplexometria',['Typy reakcií podľa prenášaných častíc: redoxné (elektróny), protolytické (protóny), komplexotvorné (celé skupiny atómov), napr. CuSO<sub>4</sub> + 4 H<sub>2</sub>O → [Cu(H<sub>2</sub>O)<sub>4</sub>]SO<sub>4</sub>.','Komplex tvorí <b>centrálny ión</b> s voľnými orbitálmi a <b>ligand</b> s voľnými elektrónovými pármi alebo π-väzbami. Donor je atóm ligandu, ktorý poskytuje elektrónový pár.','Koordinačné číslo je počet jednodonorových ligandov, najčastejšie 2, 4 a 6. KČ 2 je lineárne (Cu<sup>I</sup>, Ag<sup>I</sup>, Au<sup>I</sup>, Hg<sup>II</sup>), 3 zriedkavé (HgI<sub>3</sub><sup>-</sup>), 4 tetraéder, 6 oktaéder (najčastejšie).','<b>Chelát</b> je cyklický komplex s 5- až 6-článkovým kruhom. Aciskupiny (–OH, –COOH, –SO<sub>3</sub>H) sú kyslé, cykloskupiny (–NH<sub>2</sub>, =CO, =CS) zásadité.','Konštanta stability K = [ML]/[M][L], jej prevrátená hodnota je konštanta nestability. Platí β<sub>n</sub> = k<sub>1</sub>·k<sub>2</sub>·…·k<sub>n</sub>. Podmienená konštanta β′ = [ML]/(c′<sub>M</sub>·c′<sub>L</sub>) zohľadňuje vedľajšie reakcie (hydrolýza kovu, protonizácia ligandu).','<b>Chelatometria</b>: Na<sub>2</sub>H<sub>2</sub>Y (chelatón 3) tvorí komplexy 1 : 1 a nepotrebuje štandardizáciu (overuje sa na PbCl<sub>2</sub>). Dôležité je pH a NH<sub>4</sub><sup>+</sup> pufer.','Metalochrómne indikátory: murexid (pH 10 – 12; Ca, Cd, Cu, Zn, Co, Ni), eriochrómová čerň T (pH 9 – 10; Mg, Zn, Cd), xylenolová oranžová (pH 2 – 7; Fe, Bi, Pb, Hg, Zn, Cd, Th).','<b>Merkurimetria</b>: Hg(NO<sub>3</sub>)<sub>2</sub>, vzniká [HgX<sub>2</sub>], štandard NaCl. Indikátory: nitroprusid sodný (Votoček), difenylkarbazid (Trtílek).','<b>Argentometria</b>: AgNO<sub>3</sub>, spätná titrácia NH<sub>4</sub>SCN, štandard NaCl. Indikácia podľa Mohra (K<sub>2</sub>CrO<sub>4</sub>), Liebiga (prvý zákal), Volharda ([FeSCN]<sup>2+</sup>) alebo Fajansa (fluoresceín, eozín).']]
+];
+
+const $=s=>document.querySelector(s);
+const st={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let wrong=new Set(st.get('vch-wrong',[]));
+const saveW=()=>{st.set('vch-wrong',[...wrong]);$('#wc').textContent=wrong.size};
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[−–]/g,'-').replace(/\s|\.|,|·|\*|×|x(?=10)|°/g,'');
+
+const tl=k=>k=='o'?T.o:k+'. '+T[k];
+$('#fT').innerHTML='<option value="">všetky témy</option>'+[...Object.keys(T).filter(k=>k!='o'),'o'].map(k=>`<option value="${k}">${tl(k)}</option>`).join('');
+let q=[],i=0,ok=0,bad=0,answered=false,miss=[],started=false;
+const cnt=k=>Q.filter(x=>x.k==k).length;
+
+function start(){
+  const t=$('#fT').value,y=$('#fY').value,n=+$('#fN').value,w=$('#fW').checked;
+  let p=Q.filter(x=>(!t||x.k==t)&&(!y||x.t==y)&&(!w||wrong.has(x.id)));
+  q=shuf(p).slice(0,n);i=0;ok=0;bad=0;miss=[];score();show();
+}
+function score(){
+  const d=ok+bad;$('#sc').textContent=ok+' / '+d;
+  $('#bo').style.width=(q.length?ok/q.length*100:0)+'%';$('#bb').style.width=(q.length?bad/q.length*100:0)+'%';
+  $('#sp').textContent=q.length?(d?Math.round(ok/d*100)+' % úspešnosť · ':'')+'otázka '+Math.min(i+1,q.length)+' z '+q.length:'';
+}
+function show(){
+  answered=false;const c=$('#qc');
+  if(!q.length){c.innerHTML='<p class="qq">Pre tento výber nie sú žiadne otázky.</p><p>Ak máš zapnuté „len tie, čo som pokazil“ a zoznam je prázdny, najprv si urob bežný test.</p>';return}
+  if(i>=q.length){
+    const pct=Math.round(ok/q.length*100);
+    c.innerHTML=`<div class="qmeta"><span>Hotovo</span></div><p class="qq">${pct} % (${ok} z ${q.length}). ${pct>=60?'To by na skúške stačilo.':'Na skúšku treba 60 %, ešte raz to prejdi.'}</p>`+
+    (miss.length?'<b>Na tieto si daj pozor:</b><ol class="wl">'+miss.map(x=>`<li>${x.q} <br><b style="color:var(--ok)">${x.t=='m'?x.o[0]:x.a[0]}</b></li>`).join('')+'</ol>':'<p>Bez jedinej chyby.</p>')+
+    '<div class="nx"><button class="pri" id="again">Nový test</button>'+(miss.length?'<button id="rep">Zopakovať chybné</button>':'')+'</div>';
+    $('#again').onclick=start;
+    if(miss.length)$('#rep').onclick=()=>{q=shuf(miss);i=0;ok=0;bad=0;miss=[];score();show()};
+    return;
+  }
+  const x=q[i];
+  let h=`<div class="qmeta"><span>${tl(x.k)}</span><span class="qtype">${x.t=='m'?'krúžkovačka':'doplňovačka'}</span></div><div class="qq">${x.q}</div>`;
+  if(x.t=='m'){x.sh=shuf(x.o.map((t,j)=>({t,c:j==0})));h+='<div class="opts">'+x.sh.map((o,j)=>`<button class="opt" data-j="${j}"><i>${j+1}</i><span>${o.t}</span></button>`).join('')+'</div>'}
+  else h+='<form class="fill" id="ff"><input type="text" id="fa" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="tvoja odpoveď"><button class="pri">Skontrolovať</button><button type="button" id="dk">Neviem</button></form>';
+  h+='<div class="fb" id="fb"></div><div class="nx" id="nx"></div>';
+  c.innerHTML=h;
+  if(x.t=='m')c.querySelectorAll('.opt').forEach(b=>b.onclick=()=>pick(+b.dataset.j));
+  else{$('#ff').onsubmit=e=>{e.preventDefault();check($('#fa').value)};$('#dk').onclick=()=>check(null);if(started)$('#fa').focus({preventScroll:true})}
+  score();
+}
+function result(good,x,extra){
+  answered=true;if(good){ok++;wrong.delete(x.id)}else{bad++;wrong.add(x.id);miss.push(x)}saveW();
+  const fb=$('#fb');fb.className='fb '+(good?'ok':'bad');
+  const ans=x.t=='m'?x.o[0]:x.a[0];
+  fb.innerHTML=`<b style="color:var(--${good?'ok':'bad'})">${good?'Správne':'Nesprávne'}</b>${good?'':'Správna odpoveď: <b style="display:inline;font-size:inherit">'+ans+'</b>'}${x.e?'<div style="margin-top:6px">'+x.e+'</div>':''}`;
+  $('#nx').innerHTML=(extra||'')+`<button class="pri" id="nb">${i+1<q.length?'Ďalšia otázka':'Výsledok'}</button>`;
+  $('#nb').onclick=()=>{started=true;i++;show()};
+  const ov=$('#ov');if(ov)ov.onclick=()=>{bad--;ok++;miss.pop();wrong.delete(x.id);saveW();fb.className='fb ok';fb.querySelector('b').textContent='Uznané';fb.querySelector('b').style.color='var(--ok)';ov.remove();score()};
+  $('#nb').focus({preventScroll:true});score();
+}
+function pick(j){
+  if(answered)return;const x=q[i];
+  document.querySelectorAll('.opt').forEach((b,k)=>{b.disabled=true;if(x.sh[k].c)b.classList.add('ok');else if(k==j)b.classList.add('bad')});
+  result(x.sh[j].c,x);
+}
+function check(v){
+  if(answered)return;const x=q[i];
+  const good=v!=null&&v.trim()!==''&&x.a.some(a=>norm(a)===norm(v));
+  $('#fa').disabled=true;document.querySelectorAll('#ff button').forEach(b=>b.disabled=true);
+  result(good,x,(!good&&v&&v.trim())?'<button id="ov">Mal som pravdu</button>':'');
+}
+document.addEventListener('keydown',e=>{
+  if(e.target.tagName=='INPUT'||e.target.tagName=='SELECT')return;
+  const x=q[i];if(!x)return;
+  if(!answered&&x.t=='m'&&/^[1-4]$/.test(e.key)){const b=document.querySelectorAll('.opt')[+e.key-1];if(b){e.preventDefault();b.click()}}
+});
+$('#go').onclick=()=>{started=true;start()};
+$('#clr').onclick=()=>{wrong.clear();saveW()};
+saveW();start();
+
+$('#obs').innerHTML=OB.map(([k,n,t,it,nt])=>`<div class="ob"><h3>${n}</h3><div class="th">${t}</div><ol>${it.map(x=>`<li>${x}</li>`).join('')}</ol>${nt?`<div class="nt">${nt}</div>`:''}<button class="rv" type="button">Odkryť všetko</button></div>`).join('')+
+`<div class="ob wide"><h3>Sylabus predmetu (0. prednáška)</h3><div class="th">13 tém, z ktorých sú prednášky. V PDF je číslovanie s chybami (chýba 5 a 8, číslo 7 je dvakrát), tu je v správnom poradí.</div><ol>${SYL.map(x=>`<li>${x}</li>`).join('')}</ol><button class="rv" type="button">Odkryť všetko</button></div>`;
+$('#ho').onchange=e=>{$('#obs').classList.toggle('hideo',e.target.checked);document.querySelectorAll('#obs li').forEach(l=>l.classList.remove('open'));document.querySelectorAll('#obs .ob').forEach(o=>o.classList.remove('all'))};
+$('#obs').addEventListener('click',e=>{if(!$('#obs').classList.contains('hideo'))return;const b=e.target.closest('.rv');if(b){b.parentElement.classList.add('all');b.parentElement.querySelectorAll('li').forEach(l=>l.classList.add('open'));return}const th=e.target.closest('.th');if(th){th.parentElement.classList.toggle('all');return}const l=e.target.closest('li');if(l)l.classList.toggle('open')});
+
+$('#laws').innerHTML=LAWS.map(([n,w,t,f])=>`<div class="law" tabindex="0"><h3>${n}</h3>${w?`<div class="who">${w}</div>`:''}<div class="body"><p>${t}</p>${f?`<div class="f">${f}</div>`:''}</div></div>`).join('');
+$('#hl').onchange=e=>{$('#laws').classList.toggle('hide',e.target.checked);document.querySelectorAll('.law').forEach(l=>l.classList.remove('open'))};
+$('#laws').addEventListener('click',e=>{const l=e.target.closest('.law');if(l&&$('#laws').classList.contains('hide'))l.classList.toggle('open')});
+$('#laws').addEventListener('keydown',e=>{if((e.key=='Enter'||e.key==' ')&&e.target.classList.contains('law')&&$('#laws').classList.contains('hide')){e.preventDefault();e.target.classList.toggle('open')}});
+
+$('#tc1 tbody').innerHTML=C1.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class="val">${r[2]}</td><td>${r[3]}</td></tr>`).join('');
+$('#tc2 tbody').innerHTML=C2.map(r=>`<tr><td>${r[0]}</td><td class="val" style="white-space:normal">${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+$('#hv').onchange=e=>{document.querySelectorAll('#konstanty table').forEach(t=>t.classList.toggle('hidev',e.target.checked));document.querySelectorAll('.val').forEach(v=>v.classList.remove('open'))};
+document.querySelectorAll('#konstanty table').forEach(t=>t.addEventListener('click',e=>{const v=e.target.closest('.val');if(v&&t.classList.contains('hidev'))v.classList.toggle('open')}));
+
+$('#lec').innerHTML=LEC.map(([n,t,b])=>`<div class="lc"><h3><span>${n}.</span>${t}</h3><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul><div style="font-size:14px;color:var(--mut);margin-top:6px">${cnt(n)} otázok v teste</div></div>`).join('');
+}
+</script>
+</body>
+</html>
